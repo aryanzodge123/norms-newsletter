@@ -1,0 +1,255 @@
+{
+  "date": "2026-11-29",
+  "edition_number": 175,
+  "edition_type": "normal",
+  "headline_of_the_day": "Federal regulators shut a $6 billion Indiana bank in the largest failure in over two years",
+  "headline_cluster_id": "bd1c923412700a3332a578e1526ff682",
+  "headline_rationale": "A $6 billion bank closure is the largest failure since 2024 and directly affects depositors, borrowers, and the broader financial system.",
+  "key_points": [
+    {
+      "text": "Federal regulators shut a $6 billion Indiana lender in the biggest US bank failure since 2024.",
+      "topic": "Finance"
+    },
+    {
+      "text": "Taiwan's opposition held Taipei mayoralty but posted losses elsewhere in local elections watched for China ties.",
+      "topic": "World"
+    },
+    {
+      "text": "Israel's Netanyahu agreed to meet opposition leader for talks on a possible rotating unity government.",
+      "topic": "World"
+    },
+    {
+      "text": "Energy agency head warned harsh European winter could drive prices even higher than current levels.",
+      "topic": "Finance"
+    }
+  ],
+  "audio": {
+    "url": "https://pub-e21b0c352c734e8e9617b06cec6bce55.r2.dev/norms-audio/audio/2026-11-29.mp3",
+    "duration_seconds": 389,
+    "size_bytes": 4665888
+  },
+  "sections": [
+    {
+      "name": "Finance",
+      "stories": [
+        {
+          "cluster_id": "bd1c923412700a3332a578e1526ff682",
+          "slug": "federal-regulators-shut-6-billion-indiana-bank",
+          "title": "Federal regulators shut $6 billion Indiana bank",
+          "summary": "The closure is the largest US bank failure in over two years.",
+          "score": 8,
+          "sources": [
+            {
+              "name": "hackernews",
+              "url": "https://www.cnn.com/2026/11/27/business/united-fidelity-bank-fdic"
+            }
+          ],
+          "article": null
+        },
+        {
+          "cluster_id": "053488735968268668185b3b290e16c3",
+          "slug": "harsh-european-winter-could-push-energy-prices-higher",
+          "title": "Harsh European winter could push energy prices higher",
+          "summary": "Energy agency chief warns bills could rise if winter is severe.",
+          "score": 5,
+          "sources": [
+            {
+              "name": "bbc_business",
+              "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "article": {
+            "background": "The International Energy Agency is a group that advises governments on energy. Its head, Dr Fatih Birol, spoke on the BBC's Sunday with Laura Kuenssberg. Gas prices have risen since a war began in February. Gas is a fuel used to heat homes and generate electricity. Energy bills are a major household cost.",
+            "what_happened": "Birol warned that energy prices could go even higher if Europe has a harsh winter. He said it was impossible for the energy system to return to how it was before the Iran war. Energy bills are set to rise 26% for millions of UK households in January 2027. That rise follows a surge in gas prices since the war began. Birol said prices could climb further if the conflict is not resolved.",
+            "why_it_matters": "If you pay energy bills in the UK, your costs are set to rise sharply in January 2027. Birol's warning suggests costs could stay high or climb further. How much you pay will depend on the winter and on how the conflict develops.",
+            "quote": {
+              "text": "the largest energy security threat in history",
+              "attribution": "Fatih Birol, head of the International Energy Agency",
+              "source_url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss"
+            }
+          }
+        },
+        {
+          "cluster_id": "3e3aef2ae3f25158ca2d4f6164eb7fa8",
+          "slug": "us-trade-gap-more-than-doubled-in-a-year",
+          "title": "US trade gap more than doubled in a year",
+          "summary": "The country bought far more from abroad than it sold in October.",
+          "score": 4,
+          "sources": [
+            {
+              "name": "hackernews",
+              "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-economy-loser-trade-tariffs-peter-schiff-b3093030.html"
+            }
+          ],
+          "article": {
+            "background": "A trade gap, also called a trade deficit, means the United States buys more goods from other countries than it sells to them. Economists track this number to see how the country trades with the rest of the world. This story looks at Donald Trump's trade policies and whether the gap has shrunk. It has not.",
+            "what_happened": "The US trade gap grew in October. It more than doubled from a year earlier. The country bought far more from other countries than it sold. Financial commentator Peter Schiff criticized Trump's trade policies on Friday. He said the goods trade deficit keeps widening despite the president's efforts.",
+            "why_it_matters": "The trade gap shows how much money moves out of the country to pay for foreign goods. This report alone does not show what it will cost you. Trade policy can affect prices and jobs over time, so the trend is worth watching.",
+            "quote": {
+              "text": "the biggest loser of any president",
+              "attribution": "Peter Schiff, financial commentator and stockbroker",
+              "source_url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-economy-loser-trade-tariffs-peter-schiff-b3093030.html"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "World",
+      "stories": [
+        {
+          "cluster_id": "1dcdbd0836844640fee204aa5b608445",
+          "slug": "taiwan-opposition-holds-taipei-mayoralty-in-local-elections",
+          "title": "Taiwan opposition holds Taipei mayoralty in local elections",
+          "summary": "Kuomintang won 54 percent in Taipei but lost ground elsewhere across Taiwan.",
+          "score": 6,
+          "sources": [
+            {
+              "name": "bbc_world",
+              "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "article": {
+            "background": "Taiwan holds local elections for mayors and city leaders. The Kuomintang, or KMT, is the main opposition party. It generally favors closer ties with China, which claims Taiwan as its territory. The ruling party is the Democratic Progressive Party, or DPP.",
+            "what_happened": "The KMT kept the Taipei mayor's office in Saturday's local elections. Chiang Wan-an won nearly 54% of the vote. He beat Puma Shen, the DPP candidate. Shen is a former activist who is under sanctions from Beijing. The DPP still won in some areas seen as KMT strongholds, though it lost ground in other places.",
+            "why_it_matters": "These results will not change Taiwan's policy toward China. For most people, daily life does not change right away. Local leaders do shape things like city services and budgets, so the outcome still affects residents of these cities.",
+            "quote": {
+              "text": "victory for democracy",
+              "attribution": "Puma Shen, DPP mayoral candidate",
+              "source_url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss"
+            }
+          }
+        },
+        {
+          "cluster_id": "da961c2b260bbee7a6c33296c403fe1f",
+          "slug": "israeli-rivals-to-hold-talks-on-unity-government",
+          "title": "Israeli rivals to hold talks on unity government",
+          "summary": "Netanyahu agreed to meet opposition leader to break election deadlock with possible rotation.",
+          "score": 6,
+          "sources": [
+            {
+              "name": "bbc_world",
+              "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "article": {
+            "background": "Israel held a national election last month, in October. No single bloc won a majority in the 120-seat parliament, called the Knesset. Benjamin Netanyahu is the prime minister, but he is serving in a caretaker role until a new government forms. Gadi Eisenkot leads the opposition Yashar party, a centrist group.",
+            "what_happened": "Netanyahu is due to meet Eisenkot on Sunday morning to try to end the deadlock. On Saturday, Netanyahu said he would agree to Eisenkot becoming prime minister first. The plan would be a rotating national unity government, where leaders take turns at the top. Yashar and three other opposition parties won 48 seats. Netanyahu's bloc won 53. Both fall short of the 61 seats needed for a majority. Eisenkot has until 6 December to form a government.",
+            "why_it_matters": "For now, this changes little in daily life for most people in Israel or abroad. If a government forms, it would set policy for the next several years. The deadline means the answer could come within weeks.",
+            "quote": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Science",
+      "stories": [
+        {
+          "cluster_id": "4169aeff549be4b6416a270d2215b16f",
+          "slug": "human-tutors-outperform-ai-on-difficult-maths-questions",
+          "title": "Human tutors outperform AI on difficult maths questions",
+          "summary": "Cambridge study of 149 students found teachers beat chatbots at hard problems.",
+          "score": 4,
+          "sources": [
+            {
+              "name": "hackernews",
+              "url": "https://www.bbc.com/news/articles/c6pw47q19kngo"
+            }
+          ],
+          "article": {
+            "background": "Many students now use AI chatbots for schoolwork. An AI tutor is a program that answers questions and guides a learner through a problem. Sixth form students are older teenagers, usually aged 16 to 18. This study compared different kinds of help on hard maths questions.",
+            "what_happened": "Researchers from the University of Cambridge studied 149 sixth form students. Each student worked on maths problems with one of three kinds of help: a human teacher, an AI chatbot, or an internet search engine. The chatbot pushed students to put in more effort. Students who had a human teacher in the classroom felt less stressed. They also solved more questions.",
+            "why_it_matters": "If you or someone you know uses AI to study, this study suggests a human teacher may still help more with hard problems. The lead researcher says AI should be judged by how well it supports the whole learning process. The right answer alone is not enough.",
+            "quote": {
+              "text": "We need to start judging AI based on how far it supports the whole learning process, not just where students end up.",
+              "attribution": "Megan Ennion, who led the study",
+              "source_url": "https://www.bbc.com/news/articles/c6pw47q19kngo"
+            }
+          }
+        },
+        {
+          "cluster_id": "66db37fe327653d1bb9f9aa471f9c9c7",
+          "slug": "google-deepmind-sped-up-quantum-algorithm-by-up-to-290-times",
+          "title": "Google DeepMind sped up quantum algorithm by up to 290 times",
+          "summary": "Agents and verification improved algorithms for fusion energy and chemistry modeling.",
+          "score": 4,
+          "sources": [
+            {
+              "name": "hackernews",
+              "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification"
+            }
+          ],
+          "article": {
+            "background": "Quantum computers use the behavior of very small particles to do certain kinds of calculations. They may one day solve problems that regular supercomputers cannot. Early machines are small and limited, though. Some useful jobs, like modeling fusion energy, chemistry, and enzymes, need more resources than those machines can offer.",
+            "what_happened": "Google DeepMind, an AI research lab, says it used teams of AI agents to improve well-known quantum algorithms. An algorithm is a set of steps that tells a computer what to do. The agents helped produce quantum circuits, which are detailed instructions for a quantum computer. The company says the new circuits are much more efficient. Its headline figure is a speedup of up to 290 times. The work is described in a new paper from the lab.",
+            "why_it_matters": "For most people, this does not change anything yet. Quantum computers that can run these methods are not in common use. If the approach holds up, it could help bring useful quantum machines closer, and that could eventually matter for energy and medical research.",
+            "quote": null
+          }
+        }
+      ]
+    }
+  ],
+  "briefly": [
+    {
+      "cluster_id": "ef6972f757b9dcd4f819c6921894055e",
+      "title": "Data centers paid only 38% of the infrastructure costs linked to their growth",
+      "url": "https://www.planetizen.com/news/2026/11/138950-data-centers-need-power-lower-income-rural-residents-pay-price?hl=en-US",
+      "topic": "Business"
+    },
+    {
+      "cluster_id": "edf2b9ce31760463dca1bff7290a15aa",
+      "title": "Jagex, creators of RuneScape, detected unauthorised access to systems",
+      "url": "https://support.runescape.com/hc/en-gb/articles/53510390987409--28-NOV-Downtime",
+      "topic": "Cyber"
+    },
+    {
+      "cluster_id": "a0fe034a1e41308d8bffe1a6b94a4940",
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "url": "https://adamgreenough.net/blog/wordpress-php-versions",
+      "topic": "Tech"
+    },
+    {
+      "cluster_id": "1ea0caecac7b2f3a42519c8fa079c12e",
+      "title": "Trump's crypto company scrambles to save a loan backed by its own token",
+      "url": "https://www.citationneeded.news/world-liberty-dolomite-loan",
+      "topic": "Finance"
+    },
+    {
+      "cluster_id": "0cb03017e36951db518e909ccb3b6a2f",
+      "title": "DeepMind chief says recent leap in AI capabilities is from self-improvement",
+      "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+      "topic": "AI"
+    },
+    {
+      "cluster_id": "48eb62a3c19967b33825dee4c72e836b",
+      "title": "Google halts 'illegal construction' of Belgian AI data centre",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+      "topic": "AI"
+    },
+    {
+      "cluster_id": "30c970214c19c36f23df3b88114cb729",
+      "title": "SoCal has over 80 aftershocks after a 5.0 earthquake earlier today",
+      "url": "https://l.facebook.com/l.php?u=https%3A%2F%2Fabc7.la%2FwEBPYM%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETExUnZFZml1b0xaY2g3b05nc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH5L-xWNlsLScEzKD1Y56mHGS3HzBPyBXNTEyeWGWcNtYlBN1Wj9RrD4iS-Ox_aem_2u-kXsuDTxzdZheYKVnJ7w&h=AUBxIdld0iEpmEk8mI44VtMHQIjiJUnN5-iKm68oGs0gqum72-J64fvfQX0kbyNVQVNVK4tT1CkEpuOmEzzkMypMqtYE42WuoGPv22KXPm9shYfzs5GtXiNvVpAyHEzF7IBAnqnPEXmAfVII&__tn__=-UK-R&c%5B0%5D=AUCkchg3i9WUiPEJBY-DVD6f0VGgPKfJEPkd3FinmF16USUC-i-rkGeBftTGhlbLQxyjSoPJKBbCwR2KpqSN9V9xVJRYJz7E_sNWtBydUPnVc3p-iWSZ0qHmdzx3l_aDG9favNtLlOW2eO7ZDfBNVlZ_OlKe8_N4EuWP7TZroauBCAFdKd4rkHPGlTi7C1OOFc5_wSHkkSLYsfBr91o5dQx4Nv1DZQ",
+      "topic": "Science"
+    },
+    {
+      "cluster_id": "76c0242fd52ac70c39330537c11aa3fa",
+      "title": "James Russell, the physicist behind CD and DVD technology, has died at 95",
+      "url": "https://www.techspot.com/news/114737-james-russell-whose-inventions-laid-groundwork-cds-dvds.html",
+      "topic": "Science"
+    },
+    {
+      "cluster_id": "19e7ef113b29cf40f2a12eff6c02e118",
+      "title": "AI bots wreak havoc with UK restaurant bookings",
+      "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+      "topic": "AI"
+    }
+  ],
+  "stats": {
+    "items_ingested": 75,
+    "clusters_considered": 49,
+    "stories_run": 7,
+    "sources": 6,
+    "sections_held": 0
+  }
+}
