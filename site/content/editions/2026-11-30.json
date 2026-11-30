@@ -1,0 +1,366 @@
+{
+  "date": "2026-11-30",
+  "edition_number": 176,
+  "edition_type": "normal",
+  "headline_of_the_day": "Former Philippine president Rodrigo Duterte goes on trial at the ICC for alleged crimes against humanity",
+  "headline_cluster_id": "5fed61fc96c05ec4a7dca96eb72c5ee5",
+  "headline_rationale": "First Asian leader indicted by the ICC, setting a precedent for international justice against heads of state",
+  "key_points": [
+    {
+      "text": "Former Philippine president Rodrigo Duterte goes on trial at the ICC for alleged crimes against humanity, the first Asian leader indicted",
+      "topic": "World"
+    },
+    {
+      "text": "Spain's far right could enter government for the first time in 51 years after snap elections put conservatives and Vox on track for a coalition",
+      "topic": "World"
+    },
+    {
+      "text": "Google mistakenly suspended accounts and says the lockdowns were automated security signals, not related to AI usage",
+      "topic": "Tech"
+    },
+    {
+      "text": "Energy bills in the UK will rise 26 percent in January after gas prices surged following the Iran war",
+      "topic": "Finance"
+    },
+    {
+      "text": "A critical flaw in Erlang TLS lets attackers impersonate servers and intercept encrypted traffic",
+      "topic": "Cyber"
+    }
+  ],
+  "audio": {
+    "url": "https://pub-e21b0c352c734e8e9617b06cec6bce55.r2.dev/norms-audio/audio/2026-11-30.mp3",
+    "duration_seconds": 626,
+    "size_bytes": 7515360
+  },
+  "sections": [
+    {
+      "name": "Technology",
+      "stories": [
+        {
+          "cluster_id": "de966bc1cc45724326d93f5fd706ce39",
+          "slug": "google-mistakenly-suspended-accounts-blames-automated",
+          "title": "Google mistakenly suspended accounts, blames automated security signals",
+          "summary": "The company says temporary lockdowns were security alerts, not AI-related, and promises review of the process.",
+          "score": 6,
+          "sources": [
+            {
+              "name": "hackernews",
+              "url": "https://twitter.com/NewsFromGoogle/status/2127222026578563134"
+            }
+          ],
+          "article": {
+            "background": "Google accounts hold a lot of people's email, photos, and files. Google uses automated systems to look for signs that an account has been taken over or misused. The idea is like how a bank watches for fraud on a card. Google says these systems sometimes make a false positive, which means they flag an account that is actually fine.",
+            "what_happened": "Google says it suspended the account of a user named @itsnoahd. Google calls this a mistake on its part. Google says the suspension had nothing to do with AI use. Google describes the suspension as temporary.",
+            "why_it_matters": "If you rely on a Google account for email or photos, a false alarm can lock you out for a while. Google says these errors happen only in rare cases. The source we have does not say how often they happen or how long lockouts last.",
+            "quote": null
+          }
+        },
+        {
+          "cluster_id": "c42e5501696704c37e4bed5dc5f2b05a",
+          "slug": "google-ceo-promises-review-after-gemini-related-account-bans",
+          "title": "Google CEO promises review after Gemini-related account bans",
+          "summary": "CEO confirms automated security caused temporary lockdowns and says the company will examine how to handle such cases.",
+          "score": 4,
+          "sources": [
+            {
+              "name": "hackernews",
+              "url": "https://twitter.com/sundarpichai/status/2127253022636130380"
+            }
+          ],
+          "article": {
+            "background": "Google accounts can be locked for security reasons. Some users said their accounts were temporarily locked after using Gemini-related tools. Antigravity is a tool named in the excerpt, and Google said it was not the cause. Gemini is Google's AI assistant.",
+            "what_happened": "Sundar Pichai, Google's chief executive, replied to a user on X, the social media site. He said automated account security signals caused the temporary lockdown, not use of Antigravity. He said the account issue is now resolved. He also said Google is reviewing this area and expanding SMS verification, a text message check, starting the next day.",
+            "why_it_matters": "If Google flags your account, you may be locked out for a time. More SMS verification could let some people fix a lockout faster without waiting on Google. The excerpt does not say how far the change will reach.",
+            "quote": {
+              "text": "Confirming it was automated account security signals, not Antigravity usage, that caused this temporary account lockdown.",
+              "attribution": "Sundar Pichai, CEO of Google",
+              "source_url": "https://twitter.com/sundarpichai/status/2127253022636130380"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Business",
+      "stories": [
+        {
+          "cluster_id": "e4403ca21ebe07bb00c059aa34ef94e7",
+          "slug": "small-businesses-report-ai-generated-photos-of-broken-items",
+          "title": "Small businesses report AI-generated photos of broken items in refund fraud",
+          "summary": "A mug maker says she received suspected AI images of broken products as part of refund requests.",
+          "score": 5,
+          "sources": [
+            {
+              "name": "bbc_business",
+              "url": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "article": {
+            "background": "Naetive Studio makes customised handmade ceramics. Its mugs can take up to eight weeks to make. Artificial intelligence, or AI, is software that can create realistic pictures from simple written instructions. A refund request is a customer's request to get their money back. Naetive's founder is Mollie Warrington.",
+            "what_happened": "A small business owner received suspected AI photos of her handmade mugs. The photos showed the mugs broken, and they came with a refund request. Mollie Warrington founded Naetive Studio, and she says the claim was especially hard because margins are tight. She says she was angry about it. The studio now checks all of its photos more carefully.",
+            "why_it_matters": "Small makers often keep only a small profit on each sale. A false claim like this can cut into that income. An expert says fake refund claims made with AI are easy to try and hard for businesses to challenge. For most shoppers this changes nothing today, but small shops may check photos and claims more closely.",
+            "quote": {
+              "text": "From now on, we're double checking all of our images.",
+              "attribution": "Mollie Warrington, founder of Naetive Studio",
+              "source_url": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss"
+            }
+          }
+        },
+        {
+          "cluster_id": "b7b882a34df6dfd4f74873d8101347d5",
+          "slug": "warm-hub-expects-more-users-as-energy-bills-rise-steeply",
+          "title": "Warm hub expects more users as energy bills rise steeply",
+          "summary": "A Derby charity anticipates growing visits to its hubs where people can keep warm for free.",
+          "score": 4,
+          "sources": [
+            {
+              "name": "bbc_business",
+              "url": "https://www.bbc.co.uk/news/articles/cqp86z46l0gro?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "article": {
+            "background": "A warm hub is a place where people can go to stay warm, often for free. Flourish & Thrive is a charity that runs these hubs across Derby, a city in England. Energy bills in the UK are capped by a limit set by the regulator, Ofgem. The cap sets the most a household can be charged per unit of gas and electricity.",
+            "what_happened": "Ofgem has confirmed that the energy price cap will rise by 26% in January. The increase affects households on variable tariffs, which are energy plans where the price can change. Gillian Studdard, project manager at Flourish & Thrive, expects more people to use the hubs. The charity says more than 10,000 people have visited its Derby hubs over the past two years. It has also recently bought 20 electric blankets to help people cut heating costs at home.",
+            "why_it_matters": "If you pay for gas or electricity on a variable plan, your bills will likely rise in January. Some people may have to choose between paying for heat and paying for food. Local places that offer free warmth may see more visitors.",
+            "quote": {
+              "text": "Some people are going to have to choose between heat and eat.",
+              "attribution": "Gillian Studdard, project manager at Flourish & Thrive",
+              "source_url": "https://www.bbc.co.uk/news/articles/cqp86z46l0gro?at_medium=RSS&at_campaign=rss"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "World",
+      "stories": [
+        {
+          "cluster_id": "5fed61fc96c05ec4a7dca96eb72c5ee5",
+          "slug": "former-philippine-president-duterte-goes-on-trial-at-the-icc",
+          "title": "Former Philippine president Duterte goes on trial at the ICC",
+          "summary": "Rodrigo Duterte faces charges of crimes against humanity over his anti-drugs campaign that killed thousands.",
+          "score": 7,
+          "sources": [
+            {
+              "name": "bbc_world",
+              "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "article": {
+            "background": "Rodrigo Duterte was the president of the Philippines. He led the country from 2016 to 2022. The International Criminal Court, or ICC, is a court in The Hague, Netherlands, that tries people accused of the worst crimes, such as crimes against humanity. Duterte is now a former leader.",
+            "what_happened": "Former Philippine president Rodrigo Duterte is going on trial at the ICC. He is accused of crimes against humanity. The charges come from his campaign against illegal drugs. In that campaign, thousands of alleged drug dealers were shot and killed. Duterte is 81 years old.",
+            "why_it_matters": "Duterte is the first leader from Asia to be charged by the ICC. If he is found guilty, he would be the first former head of state or government convicted by the court. The case could shape how future leaders are held to account for their actions.",
+            "quote": null
+          }
+        },
+        {
+          "cluster_id": "7b13a77700997acbbbd5a21d178a3de5",
+          "slug": "spain-s-far-right-could-enter-government-for-first-time-in",
+          "title": "Spain's far right could enter government for first time in 51 years",
+          "summary": "The People's Party and far-right Vox are on track for a coalition majority after snap elections.",
+          "score": 6,
+          "sources": [
+            {
+              "name": "bbc_world",
+              "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "article": null
+        },
+        {
+          "cluster_id": "4a3b4aac9c8b801fccde31493c0f1805",
+          "slug": "north-korean-leader-kim-jong-un-to-visit-china",
+          "title": "North Korean leader Kim Jong Un to visit China",
+          "summary": "Kim will travel by train on the invitation of President Xi Jinping, state media confirms.",
+          "score": 5,
+          "sources": [
+            {
+              "name": "bbc_world",
+              "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "article": {
+            "background": "North Korea is a closed country led by Kim Jong Un, who has ruled it since 2011. China is its closest major ally and its main trading partner. Leaders of the two countries meet from time to time, and those visits draw close attention in the region.",
+            "what_happened": "Kim Jong Un is due to visit China at the invitation of President Xi Jinping, according to state media in both countries. South Korea's spy agency said Kim is expected to leave by train on Monday. He should pass through the Chinese border city of Dandong early Tuesday and return to Pyongyang, the North Korean capital, on Thursday. The meeting comes weeks before Xi travels to the G20 summit in Florida, where he will meet US President Donald Trump.",
+            "why_it_matters": "For most people this changes nothing right away. The visit matters because it may shape talks between North Korea and the United States. Trump has said he is interested in meeting Kim again, so future diplomacy could affect world security and prices.",
+            "quote": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Science",
+      "stories": [
+        {
+          "cluster_id": "d53182db34cc37c7cf1ee373a7576702",
+          "slug": "square-kilometre-array-telescope-reaches-construction",
+          "title": "Square Kilometre Array telescope reaches construction milestone",
+          "summary": "The radio telescope array has completed two petaflops of processing capacity with 50 more to go.",
+          "score": 3,
+          "sources": [
+            {
+              "name": "hackernews",
+              "url": "https://www.theregister.com/hpc/2026/11/30/2-petaflops-down-50-to-go-as-square-kilometre-array-preps-for-cycle-zero/5313246"
+            }
+          ],
+          "article": {
+            "background": "The Square Kilometre Array is a large science project that links radio telescopes into one network. Such telescopes collect huge amounts of data, so the project needs very powerful computers. A petaflop is a measure of computing speed, equal to one quadrillion calculations per second. The material available for this story does not give more history than that.",
+            "what_happened": "The headline says the project has reached 2 petaflops of computing power. It says about 50 more remain to be reached. It also says the project is getting ready for a stage called Cycle Zero. The article text was not available to confirm dates or other details.",
+            "why_it_matters": "For most people this changes nothing right away. The project is a science effort, so its effects would show up slowly, in research results over time. Readers who want the details can read the linked report.",
+            "quote": null
+          }
+        },
+        {
+          "cluster_id": "b009e58755ec5a71a2df2f743c344728",
+          "slug": "astronaut-photographs-sunset-over-himalayas-from-space",
+          "title": "Astronaut photographs sunset over Himalayas from space station",
+          "summary": "Image captured at the Nepal-China border shows the Tibetan Plateau bathed in golden alpenglow light.",
+          "score": 2,
+          "sources": [
+            {
+              "name": "nasa_news",
+              "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold"
+            }
+          ],
+          "article": {
+            "background": "Alpenglow is a soft gold or pink light that falls on high mountain peaks near sunset or sunrise. It happens when the Sun is low, and the valleys below have already gone dark. The International Space Station was moving toward the terminator, the line that separates day from night on Earth.",
+            "what_happened": "An astronaut aboard the International Space Station took this photo on November 13, 2026. It shows the Nepal-China border region, part of the Tibetan Plateau. The picture was taken at 5:03 p.m. Nepal Standard Time, about 10 minutes before sunset. The Sun was only two degrees above the horizon. The upper peaks of the central Himalayas glowed gold while the valleys below darkened.",
+            "why_it_matters": "For most people, this photo does not change daily life. It does show how sunset light can make distant mountains look lit from within. It also gives a clear look at a rugged stretch of the range, where some peaks rise 3,000 to 6,000 meters, or 10,000 to 20,000 feet.",
+            "quote": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Cybersecurity",
+      "stories": [
+        {
+          "cluster_id": "c7ca28f91e0b654975a17225b4ac43f2",
+          "slug": "critical-flaw-in-erlang-tls-lets-attackers-impersonate",
+          "title": "Critical flaw in Erlang TLS lets attackers impersonate servers",
+          "summary": "The vulnerability could allow interception of encrypted traffic in systems using the Erlang TLS client.",
+          "score": 4,
+          "sources": [
+            {
+              "name": "the_hacker_news",
+              "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"
+            }
+          ],
+          "article": {
+            "background": "Erlang/OTP is a widely used software platform for building systems that run many tasks at once, such as messaging and telecom services. Its TLS component handles encrypted connections, the padlock-style security that protects websites and apps. A client uses TLS to confirm it is talking to the real server before sending data.",
+            "what_happened": "A security flaw has been disclosed in the TLS client code of Erlang/OTP. The flaw is tracked as CVE-2026-124286, a standard ID for publicly known security bugs, and carries a severity score of 9.1 out of 10.0. The maintainers said in an advisory released last week that a client set to fully check the server can accept a handshake with no certificate. In that case, an attacker posing as a server could be trusted, and could read encrypted traffic.",
+            "why_it_matters": "If you use an app or service built on Erlang/OTP, your encrypted connections could be exposed until the fix is installed. Updating the software closes the gap. Most people do not need to do anything beyond installing updates when their apps and services ask for them.",
+            "quote": null
+          }
+        },
+        {
+          "cluster_id": "781619478a86b7f4ec1fd5d69e81f57c",
+          "slug": "advice-stop-handing-ai-credentials-to-sandbox-providers",
+          "title": "Advice: stop handing AI credentials to sandbox providers",
+          "summary": "Security experts warn infrastructure providers keep getting breached for the AI keys they store.",
+          "score": 3,
+          "sources": [
+            {
+              "name": "hackernews",
+              "url": "https://neonronin.sh/blog/stop-putting-model-keys-in-the-sandbox"
+            }
+          ],
+          "article": {
+            "background": "An AI key, also called an API key, is a secret code that lets a program use an AI service. The service bills the account that owns the key. Infrastructure providers are companies that host and run software for other businesses. Some also offer sandboxes, which are isolated spaces where code can run apart from everything else. Developers often give sandboxes their AI keys so the code inside can call AI models.",
+            "what_happened": "A post on neonronin.sh says three infrastructure companies were broken into in the last couple of months: OpenCode, Railway and Northflank. The post says attackers took AI keys stored by these companies, including keys for OpenAI, Anthropic and OpenRouter. It says the attackers then used the keys to run up charges, resell access, or carry out a distillation attack, which copies another company's AI model. The author argues that developers should stop giving their keys to sandbox providers. Instead, they should run their own credential broker, a gatekeeper that gives sandboxes short-lived access passes.",
+            "why_it_matters": "If you use tools that connect to AI services, a stolen key can rack up charges on the account it belongs to. Most people do not manage these keys themselves, so the practical step is to ask how a service stores them. The post's advice is aimed mainly at developers who build and run these systems.",
+            "quote": null
+          }
+        }
+      ]
+    },
+    {
+      "name": "Sports",
+      "stories": [
+        {
+          "cluster_id": "3255d9e30881e318c6661abae7a2eb1f",
+          "slug": "fijian-rugby-player-deported-after-sexual-assault-conviction",
+          "title": "Fijian rugby player deported after sexual assault conviction",
+          "summary": "Api Ratuniyarawa was jailed for two years and ten months in January 2024 and has now been deported.",
+          "score": 4,
+          "sources": [
+            {
+              "name": "bbc_sport",
+              "url": "https://www.bbc.co.uk/news/articles/cjn50ed1e6k3o?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "article": {
+            "background": "Api Ratuniyarawa is a Fijian international rugby player. He has also played for London Irish and Northampton Saints, two English rugby clubs. In January 2024 he was sentenced to two years and 10 months in prison. He admitted two counts of assault by penetration and one count of sexual assault. Assault by penetration is a serious sexual offence under UK law.",
+            "what_happened": "The three attacks happened on separate nights at the Revolution bar in Cardiff city centre. They took place between 31 October and 2 November 2023. All three were caught on CCTV. The Home Office said he was deported earlier this year. He has been banned from returning to the UK.",
+            "why_it_matters": "This case shows that a person convicted of serious crimes in the UK can be removed from the country after prison. The government says he cannot come back. For most people, this is a single case with no direct change to daily life.",
+            "quote": null
+          }
+        },
+        {
+          "cluster_id": "1d12078da8948065c0da364ee17d8305",
+          "slug": "wales-faces-norway-in-women-s-world-cup-qualifying-play-off",
+          "title": "Wales faces Norway in women's World Cup qualifying play-off",
+          "summary": "The underdogs meet the former champions in a qualifying match for the upcoming tournament.",
+          "score": 3,
+          "sources": [
+            {
+              "name": "bbc_sport",
+              "url": "https://www.bbc.co.uk/sport/football/articles/c3y0xq4050z5o?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "article": {
+            "background": "Wales' women's football team has never played at a Women's World Cup. The World Cup is the sport's biggest tournament for national teams. To qualify, a team must win its group or a play-off, which is an extra round of matches to decide the last places. Norway are former champions of the tournament.",
+            "what_happened": "Wales face Norway in a World Cup play-off. The first leg is in Cardiff on Tuesday. Norway have one of the most dangerous attacks in the game. Their players include Ada Hegerberg, who won the Ballon d'Or, football's top individual award, and Barcelona's Caroline Graham Hansen. Mared Griffiths, a 19-year-old forward for Manchester United, is confident about the match.",
+            "why_it_matters": "For most readers, this is a sports result that changes little in daily life. A win would send Wales to a World Cup for the first time, a milestone for the team and its fans.",
+            "quote": null
+          }
+        }
+      ]
+    }
+  ],
+  "briefly": [
+    {
+      "cluster_id": "3befada72938e015707973654008f254",
+      "title": "Chancellor to advise households to fix energy prices ahead of January increase",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+      "topic": "Finance"
+    },
+    {
+      "cluster_id": "bdf8a7e187fe41b443bd87b78cdf4be7",
+      "title": "Drones 'Swarmed' US Army Base at RAF Lakenheath in Suffolk in November",
+      "url": "https://www.theguardian.com/uk-news/2026/nov/28/drones-us-army-base-raf-lakenheath-suffolk-november",
+      "topic": "World"
+    },
+    {
+      "cluster_id": "0e8e25430a6bb0b6c7ac512e99d01436",
+      "title": "Spain's conservatives celebrate win, but can they reach deal to govern with Vox?",
+      "url": "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo?at_medium=RSS&at_campaign=rss",
+      "topic": "World"
+    },
+    {
+      "cluster_id": "7e00e98d2149d4dcba70164b592f14d5",
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+      "topic": "Business"
+    },
+    {
+      "cluster_id": "26811759af2f1186b60ae118446f0bb0",
+      "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
+      "url": "https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&at_campaign=rss",
+      "topic": "World"
+    },
+    {
+      "cluster_id": "d3678ef040e3bcb2305200a991788d83",
+      "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads",
+      "topic": "Tech"
+    }
+  ],
+  "stats": {
+    "items_ingested": 30,
+    "clusters_considered": 30,
+    "stories_run": 13,
+    "sources": 6,
+    "sections_held": 2
+  }
+}
