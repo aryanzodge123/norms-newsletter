@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-04",
+  "edition_number": 180,
+  "edition_type": "fallback",
+  "notice": "Today's brief is a short one. The usual edition could not be built, so here are the stories that ranked highest, with links to the sources. Full service resumes tomorrow.",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Woolworths Data Breach (Australia)",
+      "score": 7,
+      "url": "https://www.abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078",
+      "source": "hackernews"
+    },
+    {
+      "rank": 2,
+      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+      "score": 7,
+      "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 3,
+      "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+      "score": 6,
+      "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 4,
+      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+      "score": 6,
+      "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+      "source": "the_hacker_news"
+    },
+    {
+      "rank": 5,
+      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+      "score": 5,
+      "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 6,
+      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+      "score": 5,
+      "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft",
+      "source": "hackernews"
+    },
+    {
+      "rank": 7,
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "score": 5,
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 8,
+      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "score": 5,
+      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_business"
+    },
+    {
+      "rank": 9,
+      "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+      "score": 5,
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 10,
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "score": 5,
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome",
+      "source": "hackernews"
+    }
+  ]
+}
