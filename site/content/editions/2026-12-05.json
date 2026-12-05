@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-05",
+  "edition_number": 181,
+  "edition_type": "fallback",
+  "notice": "Today's brief is a short one. The usual edition could not be built, so here are the stories that ranked highest, with links to the sources. Full service resumes tomorrow.",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies",
+      "score": 7,
+      "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
+      "source": "hackernews"
+    },
+    {
+      "rank": 2,
+      "title": "U.S. job growth stalls in November with loss of 6,000 jobs",
+      "score": 7,
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6064911/u-s-job-growth-stalls-in-november-with-loss-of-6-000-jobs",
+      "source": "npr_economy"
+    },
+    {
+      "rank": 3,
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "score": 7,
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 4,
+      "title": "Five dead at Russian nuclear arms research facility after ammunition explosion",
+      "score": 6,
+      "url": "https://www.reuters.com/world/russian-nuclear-research-centre-reports-serious-incident-says-there-is-no-risk-2026-12-04",
+      "source": "hackernews"
+    },
+    {
+      "rank": 5,
+      "title": "Why the U.S. wants to keep advanced AI chips out of China's hands",
+      "score": 6,
+      "url": "https://www.pbs.org/newshour/show/why-the-u-s-wants-to-keep-advanced-ai-chips-out-of-chinas-hands",
+      "source": "pbs_politics"
+    },
+    {
+      "rank": 6,
+      "title": "I just heard from a reliable source that ECC P-256 was broken",
+      "score": 6,
+      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "source": "hackernews"
+    },
+    {
+      "rank": 7,
+      "title": "Millennium Prize Problems Update",
+      "score": 6,
+      "url": "https://www.claymath.org/news/millennium-prize-problems-update",
+      "source": "hackernews"
+    },
+    {
+      "rank": 8,
+      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+      "score": 6,
+      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 9,
+      "title": "Nvidia misses SEC deadline for quarterly report as it investigates CEO Jensen Huang's affairs",
+      "score": 6,
+      "url": "https://www.pbs.org/newshour/economy/nvidia-misses-sec-deadline-for-quarterly-report-as-it-investigates-ceo-jensen-huangs-affairs",
+      "source": "pbs_economy"
+    },
+    {
+      "rank": 10,
+      "title": "F-16 goes down over Strait of Hormuz and drone boat helps rescue pilot, U.S. says",
+      "score": 6,
+      "url": "https://www.pbs.org/newshour/world/f-16-goes-down-over-strait-of-hormuz-and-drone-boat-helps-rescue-pilot-u-s-says",
+      "source": "pbs_world"
+    }
+  ]
+}
