@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-06",
+  "edition_number": 182,
+  "edition_type": "fallback",
+  "notice": "Today's brief is a short one. The usual edition could not be built, so here are the stories that ranked highest, with links to the sources. Full service resumes tomorrow.",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "score": 7,
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 2,
+      "title": "American Friendly Fire Believed Responsible for Downed F-16 Near Iran",
+      "score": 6,
+      "url": "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat",
+      "source": "hackernews"
+    },
+    {
+      "rank": 3,
+      "title": "US official: China tested a new kind of space weapon nobody else has",
+      "score": 6,
+      "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon",
+      "source": "arstechnica"
+    },
+    {
+      "rank": 4,
+      "title": "Watch: What we know about attack on Pakistan mine",
+      "score": 6,
+      "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 5,
+      "title": "DeepMind Releases AI-Generated Lean Formalizations of 28,000 Math Papers",
+      "score": 5,
+      "url": "https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers",
+      "source": "hackernews"
+    },
+    {
+      "rank": 6,
+      "title": "People going without heating due to 'diabolical' price of oil",
+      "score": 5,
+      "url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_business"
+    },
+    {
+      "rank": 7,
+      "title": "AI Poses 'Catastrophic Risks' to Global Security, MI6 Chief Warns over Threats",
+      "score": 5,
+      "url": "https://www.ibtimes.co.uk/mi6-chief-warns-ai-global-security-risks-1836893",
+      "source": "hackernews"
+    },
+    {
+      "rank": 8,
+      "title": "What you need to know about new White House press secretary Mike Waltz",
+      "score": 5,
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
+      "source": "npr_politics"
+    },
+    {
+      "rank": 9,
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "score": 4,
+      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 10,
+      "title": "Early peanut introduction linked to a 30% drop in food allergies",
+      "score": 4,
+      "url": "https://news.uq.edu.au/2026-12-food-allergies-have-dropped-30-parents-were-advised-introduce-peanuts-early",
+      "source": "hackernews"
+    }
+  ]
+}
