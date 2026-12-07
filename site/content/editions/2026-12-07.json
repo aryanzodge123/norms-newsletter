@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-07",
+  "edition_number": 183,
+  "edition_type": "fallback",
+  "notice": "Today's brief is a short one. The usual edition could not be built, so here are the stories that ranked highest, with links to the sources. Full service resumes tomorrow.",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+      "score": 9,
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+      "source": "npr_world"
+    },
+    {
+      "rank": 2,
+      "title": "LG Energy Halts Global Production After Cyberattack",
+      "score": 7,
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/lg-energy-halts-all-global-output-after-cyberattack-shares-drop",
+      "source": "hackernews"
+    },
+    {
+      "rank": 3,
+      "title": "Senator Schumer announces plans to retire",
+      "score": 7,
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6067262/senator-schumer-announces-plans-to-retire",
+      "source": "npr_politics"
+    },
+    {
+      "rank": 4,
+      "title": "F-16 crashed near Strait of Hormuz after 'incorrect targeting' by another U.S. aircraft, military says",
+      "score": 6,
+      "url": "https://www.pbs.org/newshour/world/f-16-crashed-near-strait-of-hormuz-after-incorrect-targeting-by-another-u-s-aircraft-military-says",
+      "source": "pbs_world"
+    },
+    {
+      "rank": 5,
+      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+      "score": 5,
+      "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+      "source": "the_verge"
+    },
+    {
+      "rank": 6,
+      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+      "score": 5,
+      "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "source": "hackernews"
+    },
+    {
+      "rank": 7,
+      "title": "Watch: Destruction as tornadoes hit southern US states",
+      "score": 5,
+      "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 8,
+      "title": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
+      "score": 5,
+      "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+      "source": "hackernews"
+    },
+    {
+      "rank": 9,
+      "title": "IRS Identity Protection PIN System: Two month outage starting Nov 15 (\"planned\")",
+      "score": 5,
+      "url": "https://www.irs.gov/identity-theft-fraud-scams/get-an-identity-protection-pin",
+      "source": "hackernews"
+    },
+    {
+      "rank": 10,
+      "title": "Gambian President Adama Barrow secures third term",
+      "score": 5,
+      "url": "https://www.pbs.org/newshour/world/gambian-president-adama-barrow-secures-third-term",
+      "source": "pbs_world"
+    }
+  ]
+}
