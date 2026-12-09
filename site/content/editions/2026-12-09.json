@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-09",
+  "edition_number": 185,
+  "edition_type": "fallback",
+  "notice": "Today's brief is a short one. The usual edition could not be built, so here are the stories that ranked highest, with links to the sources. Full service resumes tomorrow.",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "score": 7,
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day",
+      "source": "krebs_on_security"
+    },
+    {
+      "rank": 2,
+      "title": "US allows private assets to be included in 401k retirement plans",
+      "score": 7,
+      "url": "https://www.reuters.com/legal/government/us-allows-private-assets-be-included-401k-retirement-plans-2026-12-08",
+      "source": "hackernews"
+    },
+    {
+      "rank": 3,
+      "title": "Supreme Court heads toward possibly dismantling another federal voting law",
+      "score": 7,
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law",
+      "source": "npr_politics"
+    },
+    {
+      "rank": 4,
+      "title": "How a Supreme Court case could make it harder to register to vote",
+      "score": 7,
+      "url": "https://www.pbs.org/newshour/show/how-a-supreme-court-case-could-make-it-harder-to-register-to-vote",
+      "source": "pbs_politics"
+    },
+    {
+      "rank": 5,
+      "title": "Valve is going to court: monopoly lawsuit against Steam maker gets trial date",
+      "score": 6,
+      "url": "https://www.gamesradar.com/games/valve-is-officially-going-to-court-monopoly-lawsuit-against-steam-maker-gets-trial-date",
+      "source": "hackernews"
+    },
+    {
+      "rank": 6,
+      "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+      "score": 6,
+      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_business"
+    },
+    {
+      "rank": 7,
+      "title": "Three Defendants Charged in Indictment to Smuggle Nvidia GPUs",
+      "score": 6,
+      "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+      "source": "hackernews"
+    },
+    {
+      "rank": 8,
+      "title": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
+      "score": 6,
+      "url": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia",
+      "source": "npr_world"
+    },
+    {
+      "rank": 9,
+      "title": "DOJ says Chinese CEO helped Megaspeed smuggle Nvidia chips into China",
+      "score": 6,
+      "url": "https://www.pbs.org/newshour/show/doj-accuses-chinese-ceo-of-smuggling-nvidia-chips-into-china",
+      "source": "pbs_politics"
+    },
+    {
+      "rank": 10,
+      "title": "House and Senate Republicans at odds over how to avoid government shutdown",
+      "score": 6,
+      "url": "https://www.pbs.org/newshour/show/house-and-senate-republicans-at-odds-over-how-to-avoid-government-shutdown",
+      "source": "pbs_politics"
+    }
+  ]
+}
