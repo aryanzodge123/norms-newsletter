@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-11",
+  "edition_number": 187,
+  "edition_type": "fallback",
+  "notice": "Today's brief is a short one. The usual edition could not be built, so here are the stories that ranked highest, with links to the sources. Full service resumes tomorrow.",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Eisenkot takes power in Israel, ending Netanyahu's long rule as prime minister",
+      "score": 8,
+      "url": "https://www.pbs.org/newshour/show/eisenkot-takes-power-in-israel-ending-netanyahus-long-rule-as-prime-minister",
+      "source": "pbs_world"
+    },
+    {
+      "rank": 2,
+      "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+      "score": 8,
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 3,
+      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+      "score": 8,
+      "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 4,
+      "title": "Congress races to avert government shutdown as Friday deadline looms",
+      "score": 7,
+      "url": "https://www.pbs.org/newshour/show/congress-races-to-avert-government-shutdown-as-friday-deadline-looms",
+      "source": "pbs_politics"
+    },
+    {
+      "rank": 5,
+      "title": "Three charged in $2.5B Nvidia GPU smuggling scheme to China",
+      "score": 7,
+      "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+      "source": "hackernews"
+    },
+    {
+      "rank": 6,
+      "title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
+      "score": 7,
+      "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+      "source": "the_hacker_news"
+    },
+    {
+      "rank": 7,
+      "title": "FBI portal hack compromised personal data of at least 100,000 people, lawmaker says",
+      "score": 7,
+      "url": "https://www.pbs.org/newshour/politics/fbi-portal-hack-compromised-personal-data-of-at-least-100000-people-lawmaker-says",
+      "source": "pbs_politics"
+    },
+    {
+      "rank": 8,
+      "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+      "score": 6,
+      "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_business"
+    },
+    {
+      "rank": 9,
+      "title": "Federal hemp THC ban upends small businesses",
+      "score": 6,
+      "url": "https://www.cnn.com/2026/12/10/economy/federal-hemp-thc-ban-small-businesses",
+      "source": "hackernews"
+    },
+    {
+      "rank": 10,
+      "title": "500 papers report randomly generated numbers as data",
+      "score": 6,
+      "url": "https://blacklight.science/posts/papers-report-rng-data",
+      "source": "hackernews"
+    }
+  ]
+}
