@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-13",
+  "edition_number": 189,
+  "edition_type": "fallback",
+  "notice": "Today's brief is a short one. The usual edition could not be built, so here are the stories that ranked highest, with links to the sources. Full service resumes tomorrow.",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Character.ai is poised to sell user data for $10M to an anonymous bidder",
+      "score": 7,
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder",
+      "source": "hackernews"
+    },
+    {
+      "rank": 2,
+      "title": "An AI Firm Found Chinese Code in 22 Security-Vetted US Military SW Packages",
+      "score": 6,
+      "url": "https://www.ibtimes.com/air-force-restricts-platform-one-over-code-dependencies-3810786",
+      "source": "hackernews"
+    },
+    {
+      "rank": 3,
+      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "score": 6,
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 4,
+      "title": "Congress Gives Trump Power over Copyright Office, Stoking A.I. Fears",
+      "score": 6,
+      "url": "https://www.nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-copyright-office.html",
+      "source": "hackernews"
+    },
+    {
+      "rank": 5,
+      "title": "Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X",
+      "score": 6,
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25387/streamlining-mortgage-servicing-for-borrowers-experiencing-payment-difficulties-regulation-x",
+      "source": "federal_register"
+    },
+    {
+      "rank": 6,
+      "title": "Voluntary Tanker Agreement: Proposed Changes Regarding Vessels Built or Repaired in Countries Subject to a United States Arms Embargo",
+      "score": 4,
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25370/voluntary-tanker-agreement-proposed-changes-regarding-vessels-built-or-repaired-in-countries-subject",
+      "source": "federal_register"
+    },
+    {
+      "rank": 7,
+      "title": "Fred Hutch researcher accuses GPT Astra of passing off synthetic data as real",
+      "score": 4,
+      "url": "https://runtimewire.com/article/fred-hutch-researcher-accuses-openai-s-gpt-6-3-astra-of-passing-off-synthetic",
+      "source": "hackernews"
+    },
+    {
+      "rank": 8,
+      "title": "US psychiatric group makes change to how personality disorders are diagnosed",
+      "score": 4,
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/american-psychiatric-association-dsm-5-personality-disorder",
+      "source": "hackernews"
+    },
+    {
+      "rank": 9,
+      "title": "Union Pacific Corporation and Union Pacific Railroad Company-Control-Norfolk Southern Corporation and Norfolk Southern Railway Company",
+      "score": 4,
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25371/union-pacific-corporation-and-union-pacific-railroad-company-control-norfolk-southern-corporation",
+      "source": "federal_register"
+    },
+    {
+      "rank": 10,
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "score": 4,
+      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    }
+  ]
+}
