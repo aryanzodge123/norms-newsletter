@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-16",
+  "edition_number": 192,
+  "edition_type": "fallback",
+  "notice": "Today's brief is a short one. The usual edition could not be built, so here are the stories that ranked highest, with links to the sources. Full service resumes tomorrow.",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Grand jury refused to indict Comey in classified leak case, prosecutor says",
+      "score": 7,
+      "url": "https://www.pbs.org/newshour/politics/grand-jury-refused-to-indict-comey-in-classified-leak-case-prosecutor-says",
+      "source": "pbs_politics"
+    },
+    {
+      "rank": 2,
+      "title": "Supreme Court won't intervene in lawsuit over Washington state's trans athlete rules",
+      "score": 6,
+      "url": "https://www.pbs.org/newshour/politics/supreme-court-wont-intervene-in-lawsuit-over-washington-states-trans-athlete-rules",
+      "source": "pbs_politics"
+    },
+    {
+      "rank": 3,
+      "title": "AI-assisted attacker stole vCenter's SSO signing key in 69 seconds",
+      "score": 6,
+      "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
+      "source": "hackernews"
+    },
+    {
+      "rank": 4,
+      "title": "Governor Abbott Announces $22B TSMC Expansion in Texas",
+      "score": 6,
+      "url": "https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county",
+      "source": "hackernews"
+    },
+    {
+      "rank": 5,
+      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "score": 6,
+      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 6,
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+      "score": 6,
+      "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+      "source": "hackernews"
+    },
+    {
+      "rank": 7,
+      "title": "MacKenzie Scott donates $1B to Feeding America",
+      "score": 5,
+      "url": "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756",
+      "source": "hackernews"
+    },
+    {
+      "rank": 8,
+      "title": "G20 ends with divisions over Russia and Ukraine war on full display",
+      "score": 5,
+      "url": "https://www.pbs.org/newshour/show/g20-ends-with-divisions-over-russia-and-ukraine-war-on-full-display",
+      "source": "pbs_world"
+    },
+    {
+      "rank": 9,
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "score": 5,
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
+      "source": "krebs_on_security"
+    },
+    {
+      "rank": 10,
+      "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+      "score": 5,
+      "url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    }
+  ]
+}
