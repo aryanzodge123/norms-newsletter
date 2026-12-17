@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-17",
+  "edition_number": 193,
+  "edition_type": "fallback",
+  "notice": "Today's brief is a short one. The usual edition could not be built, so here are the stories that ranked highest, with links to the sources. Full service resumes tomorrow.",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "score": 8,
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 2,
+      "title": "Trump vetoes Epstein Transparency Act II minutes before it became law",
+      "score": 7,
+      "url": "https://www.13newsnow.com/article/news/nation-world/new-epstein-files-bill/507-15ec8444-e188-474c-9d1c-a89f5ff6bd18",
+      "source": "hackernews"
+    },
+    {
+      "rank": 3,
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "score": 7,
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "source": "hackernews"
+    },
+    {
+      "rank": 4,
+      "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+      "score": 7,
+      "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+      "source": "cnbc_business"
+    },
+    {
+      "rank": 5,
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "score": 7,
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_business"
+    },
+    {
+      "rank": 6,
+      "title": "Interest rate vote on knife-edge ahead of decision",
+      "score": 6,
+      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_business"
+    },
+    {
+      "rank": 7,
+      "title": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
+      "score": 6,
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16",
+      "source": "hackernews"
+    },
+    {
+      "rank": 8,
+      "title": "State Dept reveals systemic, industrial-scale diversion of Nvidia chips to China",
+      "score": 6,
+      "url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion",
+      "source": "hackernews"
+    },
+    {
+      "rank": 9,
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "score": 6,
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
+      "source": "techcrunch"
+    },
+    {
+      "rank": 10,
+      "title": "Canada's Bill C-22 has received royal assent",
+      "score": 6,
+      "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
+      "source": "hackernews"
+    }
+  ]
+}
