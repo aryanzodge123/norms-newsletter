@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-19",
+  "edition_number": 194,
+  "edition_type": "fallback",
+  "notice": "Today's brief is a short one. The usual edition could not be built, so here are the stories that ranked highest, with links to the sources. Full service resumes tomorrow.",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
+      "score": 7,
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
+      "source": "npr_politics"
+    },
+    {
+      "rank": 2,
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "score": 7,
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 3,
+      "title": "Poland prepares for possible battle with Russia on NATO's eastern flank",
+      "score": 6,
+      "url": "https://www.pbs.org/newshour/show/poland-prepares-for-possible-battle-with-russia-on-natos-eastern-flank",
+      "source": "pbs_world"
+    },
+    {
+      "rank": 4,
+      "title": "Expanding our safeguards on AI research",
+      "score": 6,
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "hackernews"
+    },
+    {
+      "rank": 5,
+      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "score": 6,
+      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 6,
+      "title": "Major retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
+      "score": 6,
+      "url": "https://www.pbs.org/newshour/economy/major-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice",
+      "source": "pbs_economy"
+    },
+    {
+      "rank": 7,
+      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+      "score": 6,
+      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 8,
+      "title": "Somali refugees without permanent residence can be deported, Rubio determines",
+      "score": 6,
+      "url": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines",
+      "source": "pbs_world"
+    },
+    {
+      "rank": 9,
+      "title": "At G20, Trump and Europe publicly clash over Russia and Ukraine",
+      "score": 6,
+      "url": "https://www.pbs.org/newshour/podcasts/compass-points-with-pbs-news/at-g20-trump-and-europe-publicly-clash-over-russia-and-ukraine",
+      "source": "pbs_world"
+    },
+    {
+      "rank": 10,
+      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+      "score": 6,
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    }
+  ]
+}
