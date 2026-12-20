@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-20",
+  "edition_number": 195,
+  "edition_type": "fallback",
+  "notice": "Today's brief is a short one. The usual edition could not be built, so here are the stories that ranked highest, with links to the sources. Full service resumes tomorrow.",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Never-before-seen cyberweapon used in US water system attacks",
+      "score": 7,
+      "url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+      "source": "hackernews"
+    },
+    {
+      "rank": 2,
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "score": 6,
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 3,
+      "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
+      "score": 6,
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+      "source": "hackernews"
+    },
+    {
+      "rank": 4,
+      "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+      "score": 6,
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
+      "source": "npr_politics"
+    },
+    {
+      "rank": 5,
+      "title": "Federal Management Regulation; Disposition of Federal Firearms",
+      "score": 5,
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25971/federal-management-regulation-disposition-of-federal-firearms",
+      "source": "federal_register"
+    },
+    {
+      "rank": 6,
+      "title": "Police officers injured as Israel anti-government protests turn violent",
+      "score": 5,
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 7,
+      "title": "Hertz will pay $168M to customers it falsely accused of stealing its cars",
+      "score": 5,
+      "url": "https://www.npr.org/2022/12/06/1140998674/hertz-false-accusation-stealing-cars-settlement",
+      "source": "hackernews"
+    },
+    {
+      "rank": 8,
+      "title": "Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products",
+      "score": 4,
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological",
+      "source": "federal_register"
+    },
+    {
+      "rank": 9,
+      "title": "Japan Is Arming for a War America Might Not Show Up For",
+      "score": 4,
+      "url": "https://www.politico.com/news/magazine/2026/12/18/japan-defense-okinawa-taiwan-china-01210622",
+      "source": "hackernews"
+    },
+    {
+      "rank": 10,
+      "title": "The Allstate Corporation victim of artificial intelligence-driven cyberattack",
+      "score": 4,
+      "url": "https://www.allstateinvestors.com/static-files/adece2eb-83a9-46ea-a7ce-9584d8b49611",
+      "source": "hackernews"
+    }
+  ]
+}
