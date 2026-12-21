@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-21",
+  "edition_number": 196,
+  "edition_type": "fallback",
+  "notice": "Today's brief is a short one. The usual edition could not be built, so here are the stories that ranked highest, with links to the sources. Full service resumes tomorrow.",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "score": 6,
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
+      "source": "hackernews"
+    },
+    {
+      "rank": 2,
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "score": 6,
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 3,
+      "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
+      "score": 6,
+      "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 4,
+      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+      "score": 6,
+      "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+      "source": "hackernews"
+    },
+    {
+      "rank": 5,
+      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+      "score": 6,
+      "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 6,
+      "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "score": 5,
+      "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+      "source": "hackernews"
+    },
+    {
+      "rank": 7,
+      "title": "Federal Management Regulation; Disposition of Federal Firearms",
+      "score": 5,
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25971/federal-management-regulation-disposition-of-federal-firearms",
+      "source": "federal_register"
+    },
+    {
+      "rank": 8,
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "score": 5,
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "source": "hackernews"
+    },
+    {
+      "rank": 9,
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "score": 5,
+      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "source": "hackernews"
+    },
+    {
+      "rank": 10,
+      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "score": 5,
+      "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    }
+  ]
+}
