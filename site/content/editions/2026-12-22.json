@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-22",
+  "edition_number": 197,
+  "edition_type": "fallback",
+  "notice": "Today's brief is a short one. The usual edition could not be built, so here are the stories that ranked highest, with links to the sources. Full service resumes tomorrow.",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Chinese Hackers Hijacked Intercept's Tip Line, Researchers Say",
+      "score": 6,
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/chinese-hackers-hijacked-intercept-s-tip-line-researchers-say",
+      "source": "hackernews"
+    },
+    {
+      "rank": 2,
+      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+      "score": 6,
+      "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+      "source": "the_hacker_news"
+    },
+    {
+      "rank": 3,
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "score": 6,
+      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_business"
+    },
+    {
+      "rank": 4,
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "score": 6,
+      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "source": "the_hacker_news"
+    },
+    {
+      "rank": 5,
+      "title": "UN Security Council backs interim secretary-general",
+      "score": 6,
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
+      "source": "npr_world"
+    },
+    {
+      "rank": 6,
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "score": 6,
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "source": "the_hacker_news"
+    },
+    {
+      "rank": 7,
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "score": 6,
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 8,
+      "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
+      "score": 5,
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 9,
+      "title": "Meta accused of torrenting 82TB of pirated books",
+      "score": 5,
+      "url": "https://www.techspot.com/news/115056-meta-accused-torrenting-82tb-pirated-books-what-call.html",
+      "source": "hackernews"
+    },
+    {
+      "rank": 10,
+      "title": "Zhenwu M890 – AI chip launched by Alibaba based on T-Head",
+      "score": 4,
+      "url": "https://baike.baidu.com/en/item/Zhenwu%20M890/4005628",
+      "source": "hackernews"
+    }
+  ]
+}
