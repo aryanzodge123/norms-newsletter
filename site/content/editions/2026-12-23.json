@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-23",
+  "edition_number": 198,
+  "edition_type": "fallback",
+  "notice": "Today's brief is a short one. The usual edition could not be built, so here are the stories that ranked highest, with links to the sources. Full service resumes tomorrow.",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "US court finds FBI violated domestic surveillance rules",
+      "score": 6,
+      "url": "https://www.reuters.com/legal/litigation/us-court-finds-fbi-violated-domestic-surveillance-rules-2026-12-22",
+      "source": "hackernews"
+    },
+    {
+      "rank": 2,
+      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+      "score": 6,
+      "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 3,
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "score": 6,
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 4,
+      "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+      "score": 6,
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 5,
+      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+      "score": 6,
+      "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks",
+      "source": "hackernews"
+    },
+    {
+      "rank": 6,
+      "title": "NBA approves new franchise in Las Vegas",
+      "score": 6,
+      "url": "https://www.bbc.co.uk/sport/basketball/articles/cm9qqvpyd8ydo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_sport"
+    },
+    {
+      "rank": 7,
+      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+      "score": 5,
+      "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 8,
+      "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+      "score": 5,
+      "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 9,
+      "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+      "score": 5,
+      "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221",
+      "source": "hackernews"
+    },
+    {
+      "rank": 10,
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "score": 5,
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    }
+  ]
+}
