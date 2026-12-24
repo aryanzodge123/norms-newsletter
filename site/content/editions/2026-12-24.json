@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-24",
+  "edition_number": 199,
+  "edition_type": "fallback",
+  "notice": "Today's brief is a short one. The usual edition could not be built, so here are the stories that ranked highest, with links to the sources. Full service resumes tomorrow.",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
+      "score": 7,
+      "url": "https://www.pbs.org/newshour/politics/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees",
+      "source": "pbs_politics"
+    },
+    {
+      "rank": 2,
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "score": 7,
+      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "source": "the_hacker_news"
+    },
+    {
+      "rank": 3,
+      "title": "I added 4 lines to a Hugging Face GGUF and hijacked a local coding agent",
+      "score": 6,
+      "url": "https://quesma.com/blog/gguf-backdoor",
+      "source": "hackernews"
+    },
+    {
+      "rank": 4,
+      "title": "AI flags more than 250,000 suspicious cancer research papers",
+      "score": 6,
+      "url": "https://www.sciencedaily.com/releases/2026/07/260714225538.htm",
+      "source": "hackernews"
+    },
+    {
+      "rank": 5,
+      "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
+      "score": 6,
+      "url": "https://www.pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months",
+      "source": "pbs_politics"
+    },
+    {
+      "rank": 6,
+      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+      "score": 6,
+      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 7,
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "score": 6,
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+      "source": "hackernews"
+    },
+    {
+      "rank": 8,
+      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+      "score": 6,
+      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine",
+      "source": "arstechnica"
+    },
+    {
+      "rank": 9,
+      "title": "Kansas and Missouri Declare State of Emergency over AI Cyberattacks",
+      "score": 6,
+      "url": "https://bsc.news/news/kansas-missouri-state-emergency-cyberattacks",
+      "source": "hackernews"
+    },
+    {
+      "rank": 10,
+      "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+      "score": 6,
+      "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment",
+      "source": "hackernews"
+    }
+  ]
+}
