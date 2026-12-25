@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-25",
+  "edition_number": 200,
+  "edition_type": "fallback",
+  "notice": "Today's brief is a short one. The usual edition could not be built, so here are the stories that ranked highest, with links to the sources. Full service resumes tomorrow.",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "score": 8,
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "source": "hackernews"
+    },
+    {
+      "rank": 2,
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "score": 6,
+      "url": "https://calif.io/research/airdrop",
+      "source": "hackernews"
+    },
+    {
+      "rank": 3,
+      "title": "Dutch court orders immediate ban on sale of Meta glasses in the Netherlands over privacy concerns",
+      "score": 6,
+      "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns",
+      "source": "pbs_world"
+    },
+    {
+      "rank": 4,
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "score": 6,
+      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "source": "the_hacker_news"
+    },
+    {
+      "rank": 5,
+      "title": "Our Soil Tests Found Lead in Omaha's Yards Despite EPA Cleanup",
+      "score": 6,
+      "url": "https://www.propublica.org/article/lead-contamination-epa-superfund-omaha-nebraska-analysis",
+      "source": "hackernews"
+    },
+    {
+      "rank": 6,
+      "title": "U.S. military will support immigration enforcement with planes and National Guard troops, AP reports",
+      "score": 6,
+      "url": "https://www.pbs.org/newshour/nation/u-s-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-ap-reports",
+      "source": "pbs_politics"
+    },
+    {
+      "rank": 7,
+      "title": "SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "score": 6,
+      "url": "https://www.bbc.com/news/articles/cxyvv777r1rdo",
+      "source": "hackernews"
+    },
+    {
+      "rank": 8,
+      "title": "Why talk of US military action against Cuba is growing",
+      "score": 6,
+      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 9,
+      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "score": 5,
+      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 10,
+      "title": "Trump says he'll sign chips export bill after announcing extension of trade truce with China",
+      "score": 5,
+      "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china",
+      "source": "pbs_world"
+    }
+  ]
+}
