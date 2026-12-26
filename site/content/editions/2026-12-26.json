@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-26",
+  "edition_number": 201,
+  "edition_type": "fallback",
+  "notice": "Today's brief is a short one. The usual edition could not be built, so here are the stories that ranked highest, with links to the sources. Full service resumes tomorrow.",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "860k Travellers' Data, Passport Details Exposed: South Korea's Customs System",
+      "score": 7,
+      "url": "https://www.ibtimes.sg/860000-travellers-data-passport-details-exposed-ai-powered-hack-breaches-south-koreas-customs-98079",
+      "source": "hackernews"
+    },
+    {
+      "rank": 2,
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "score": 6,
+      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "source": "the_hacker_news"
+    },
+    {
+      "rank": 3,
+      "title": "News Wrap: Finland says object shot down in its airspace was likely a Russian missile",
+      "score": 6,
+      "url": "https://www.pbs.org/newshour/show/news-wrap-finland-says-object-shot-down-in-its-airspace-was-likely-a-russian-missile",
+      "source": "pbs_world"
+    },
+    {
+      "rank": 4,
+      "title": "Unlicensed betting sponsors to be banned from Premier League",
+      "score": 6,
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_sport"
+    },
+    {
+      "rank": 5,
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "score": 6,
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 6,
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "score": 6,
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 7,
+      "title": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth capabilities",
+      "score": 6,
+      "url": "https://www.pbs.org/newshour/world/japan-approves-a-record-82-8-billion-defense-budget-ramping-up-drones-and-stealth-capabilities",
+      "source": "pbs_world"
+    },
+    {
+      "rank": 8,
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "score": 6,
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "source": "the_hacker_news"
+    },
+    {
+      "rank": 9,
+      "title": "Trinidad and Tobago pulls diplomats from Cuba as fears of U.S. military intervention grow",
+      "score": 6,
+      "url": "https://www.pbs.org/newshour/politics/trinidad-and-tobago-pulls-diplomats-from-cuba-as-fears-of-u-s-military-intervention-grow",
+      "source": "pbs_politics"
+    },
+    {
+      "rank": 10,
+      "title": "Al Jazeera network banned from operating in Pakistan",
+      "score": 6,
+      "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    }
+  ]
+}
