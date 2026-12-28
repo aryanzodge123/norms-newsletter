@@ -353,7 +353,7 @@ how many stories they want. Norm groups what different outlets reported about
 the same event, scores how much it matters, and writes a short version with its
 sources. The edition ends. There is no infinite scroll.
 
-Status: in beta, for iPhone, by invite. The site collects a waiting list.
+Status: coming soon, for iPhone. The site collects a waiting list.
 
 ## What it does
 

@@ -193,7 +193,7 @@ still reads whole. It follows a phone's dark mode where the mail app allows it.
 
 ## Things a reader should not mistake for spec
 
-- **The front page says "We'll email your invite."** That is one message to
+- **The front page says "We'll email you when Norm launches."** That is one message to
   everyone on the waiting list, which makes it the first broadcast, and the rule
   in `PROPOSED-SPEC.md` applies to it: a real unsubscribe has to exist first.
 - **The front page shows running stories, Explore and asking for a story to be

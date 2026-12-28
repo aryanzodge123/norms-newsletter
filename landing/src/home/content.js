@@ -445,7 +445,7 @@ export const EDITIONS = [
 export const QUESTIONS = [
   {
     q: 'What is Norm?',
-    a: 'A daily news app. Each morning it gives you one short edition, made from the topics you follow. When you finish it, there’s nothing more to scroll.'
+    a: 'A daily news app for iPhone. Each morning it gives you one short edition, made from the topics you follow. When you finish it, there’s nothing more to scroll.'
   },
   {
     q: 'Who writes the stories?',
@@ -461,7 +461,7 @@ export const QUESTIONS = [
   },
   {
     q: 'What happens to my email?',
-    a: 'We use it to send your beta invite and tell you how Norm is coming along. We never sell or share it. Reply OFF to any message and you’re removed.'
+    a: 'We use it to tell you how Norm is coming along and when it launches. We never sell or share it. Reply OFF to any message and you’re removed.'
   }
 ]
 

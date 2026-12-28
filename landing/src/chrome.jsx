@@ -36,7 +36,8 @@ export function goTo(id) {
   const top = el.getBoundingClientRect().top + scrollY - (isNarrow() ? 24 : 0)
   scrollTo({ top: id === 'top' ? 0 : top, behavior: smooth() })
   /* Without this the page moves and the keyboard does not. */
-  el.focus({ preventScroll: true })
+  const box = id === 'join' && el.querySelector('input[type=email]')
+  ;(box || el).focus({ preventScroll: true })
 }
 
 /* The hrefs stay real for a page whose script has not run, and for a
@@ -99,7 +100,7 @@ export function Bar({ front = false }) {
             ))}
       </nav>
       <a className={formNear ? 'btn sm hid' : 'btn sm'} href="#join" onClick={jump('join')}>
-        Join the beta
+        Coming soon
       </a>
     </header>
   )
@@ -111,7 +112,7 @@ export function SignupForm({ id, list }) {
   if (list.done) {
     return (
       <p className="ok" role="status">
-        You’re on the list. We’ll email your invite.
+        You’re on the list. We’ll email you when Norm launches.
       </p>
     )
   }
@@ -138,7 +139,7 @@ export function SignupForm({ id, list }) {
             the markup ever fills this one. */}
         <input type="text" name="company" className="trap" tabIndex={-1} autoComplete="off" aria-hidden="true" />
         <button type="submit" className="btn" disabled={list.sending} aria-busy={list.sending || undefined}>
-          Join the beta
+          Coming soon
         </button>
       </form>
       <p className="note" id={`${id}-note`} role="status">

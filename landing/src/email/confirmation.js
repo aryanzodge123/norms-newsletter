@@ -10,14 +10,15 @@
 
 export const SUBJECT = 'You’re on the list'
 
-const PREVIEW = 'We’ll email your invite. Here’s something to read until then.'
+const PREVIEW = 'Norm is coming soon. Here’s something to read until then.'
 
 /* The daily edition's site. The same address as THE_BRIEF in faq-content.js. */
 const EDITION = 'https://aryanzodge123.github.io/norms-newsletter/'
 
 export const TEXT = `You’re on the list
 
-Thanks for joining the Norm beta. We’ll email your invite as soon as it’s ready.
+Norm is coming soon. Thanks for staying connected as we get ready for launch.
+We’ll email you when it’s here.
 
 Until then, we won’t fill your inbox. You’ll only hear from us when something
 real changes.
@@ -27,7 +28,7 @@ Read it before the app opens
 Norm’s daily edition is free on the web, and so is every past one.
 ${EDITION}
 
-You joined the beta list at norm.news. Reply with the word off and you’re
+You signed up at norm.news. Reply with the word off and you’re
 removed.
 `
 
@@ -138,7 +139,7 @@ export function html(origin) {
 
 <tr><td style="padding-top:36px">
 <h1 class="ink" style="margin:0 0 14px;font-family:${SERIF};font-weight:500;font-size:36px;line-height:41px;letter-spacing:-0.02em;color:${INK}">You’re on the list</h1>
-<p class="ink" style="${read}">Thanks for joining the Norm beta. We’ll email your invite as soon as it’s ready.</p>
+<p class="ink" style="${read}">Norm is coming soon. Thanks for staying connected as we get ready for launch. We’ll email you when it’s here.</p>
 </td></tr>
 
 ${follow(origin)}
@@ -155,7 +156,7 @@ ${follow(origin)}
 </td></tr>
 
 <tr><td style="padding-top:44px">
-<p class="muted rule" style="margin:0;padding-top:18px;border-top:1px solid ${RULE};font-family:${SANS};font-size:13px;line-height:18px;color:${MUTED}">You joined the beta list at norm.news. Reply with the word off and you’re removed.</p>
+<p class="muted rule" style="margin:0;padding-top:18px;border-top:1px solid ${RULE};font-family:${SANS};font-size:13px;line-height:18px;color:${MUTED}">You signed up at norm.news. Reply with the word off and you’re removed.</p>
 </td></tr>
 
 </table>
