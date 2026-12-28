@@ -13,9 +13,7 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" href="/favicon.ico" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <!-- The morning paper. This page carries no delivery dial, so like /faq
-         the value here is the palette the visitor actually gets. -->
-    <meta name="theme-color" content="#f6f4ee" />
+    <meta name="theme-color" content="#faf8f5" />
 
     <!-- Absolute URLs, because Open Graph requires them. This is the third
          page whose head names the domain, for the same reason index.html and
@@ -44,28 +42,18 @@
     <meta name="twitter:image" content="https://norm.news/og.png?v=2" />
     <meta name="twitter:image:alt" content="Norm's Newsletter: a steaming mug beside the word Norm." />
 
-    <!-- Same reveal defeat as the other two pages: every element starts at
-         opacity 0 and is revealed by script, so without this a visitor with
-         JavaScript off receives a complete document and sees a blank screen.
-
-         The nav rule is the header's. The hamburger is the one control here
-         that does nothing without JavaScript, so it is hidden and the real
-         links are shown in its place. -->
+    <!-- The page is prerendered and readable without script. What script opens,
+         this opens. -->
     <noscript>
       <style>
-        .impress,
-        .reveal {
-          opacity: 1 !important;
-          transform: none !important;
-          filter: none !important;
+        .home .ax {
+          grid-template-rows: 1fr !important;
         }
-        .nav-toggle {
+        .home .ay {
+          visibility: visible !important;
+        }
+        .home .tv {
           display: none !important;
-        }
-        .site-nav {
-          display: flex !important;
-          flex-wrap: wrap;
-          justify-content: flex-end;
         }
       </style>
     </noscript>

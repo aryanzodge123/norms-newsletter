@@ -46,6 +46,21 @@ export const Mug = ({ size = 26 }) => (
   </svg>
 )
 
+/* The mug beside the wordmark. The same drawing with its box cropped to the
+   ink, so the box's bottom edge is the bottom of the cup and the cup stands on
+   the line the letters stand on (.logo in home.css aligns by baseline). */
+export const MugMark = () => (
+  <svg className="mark" viewBox="27 0 76 100" aria-hidden="true">
+    <g fill="none" stroke="currentColor" strokeWidth="5" strokeLinecap="round">
+      <path d="M41,50 Q33,38 41,30 Q49,22 41,14" />
+      <path d="M58,50 Q50,36 58,26 Q66,14 58,4" />
+      <path d="M75,50 Q67,38 75,30 Q83,22 75,14" />
+    </g>
+    <path d="M84,68 C102,68 102,90 84,90" fill="none" stroke="currentColor" strokeWidth="8" strokeLinecap="round" />
+    <rect x="28" y="58" width="56" height="42" rx="6" fill="currentColor" />
+  </svg>
+)
+
 /* The mug while Norm is looking something up: the app's thinking steam. */
 export const ThinkingMug = () => (
   <svg className="mg8" viewBox="16 -6 96 110" width="24" height="27" aria-hidden="true">

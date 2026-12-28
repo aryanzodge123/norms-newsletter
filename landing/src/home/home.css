@@ -1,7 +1,7 @@
-/* The front page.
+/* norm.news.
  *
- * Its own stylesheet, on purpose: /faq and /blog keep index.css and none of
- * this reaches them. Everything is scoped to .home.
+ * The site's one stylesheet: the front page, /faq, /blog and the posts. All of
+ * it is scoped to .home, and what only the other pages use to .sub, at the end.
  *
  * How it is laid out, because the order matters:
  *   1. the design as drawn at 1440
@@ -2626,6 +2626,10 @@ html {
   background: #faf8f5;
   -webkit-text-size-adjust: 100%;
 }
+/* Set by Bar while the last screen is under it. */
+html.at-end {
+  background: #3f6a50;
+}
 body {
   margin: 0;
 }
@@ -2802,5 +2806,181 @@ body {
   }
   .home.home .form .btn {
     padding: 0 12px;
+  }
+}
+
+/* The mug and the word are one mark: the cup stands on the line the letters
+   stand on, and the steam rises past them. MugMark's box ends at the bottom of
+   the cup, so its bottom edge is its baseline and nothing needs a nudge. */
+.home.home .hb .logo {
+  align-items: baseline;
+  gap: 0.37em;
+  line-height: 1;
+}
+.home .mark {
+  flex: none;
+  display: block;
+  width: 0.91em;
+  height: 1.2em;
+}
+
+/* The last screen is never shorter than the window. Any shorter and it stops
+   below the bar at the end of the page, with a strip of the section above it
+   showing between two greens. lvh is a phone's window with its toolbars away,
+   which is how the end of the page is reached. */
+.home.home .dn7 {
+  min-height: 100vh;
+  min-height: 100lvh;
+  padding-top: 152px;
+  padding-bottom: 64px;
+}
+@media (max-width: 899px) {
+  .home.home .dn7 {
+    padding-top: 112px;
+    padding-bottom: 40px;
+  }
+}
+
+/* 5. ------------------------------------------------- /faq, /blog, the posts
+
+   The same parts as the front page. What is here is only what those pages have
+   and it does not: a title that is not the opening, and an article. */
+.sub section:first-child {
+  padding-top: 168px;
+}
+.sub.home h1 {
+  font: 500 72px/74px "Newsreader", Georgia, serif;
+  letter-spacing: -2.4px;
+  white-space: normal;
+  text-wrap: balance;
+  margin: 0 !important;
+}
+.sub .ttl .body {
+  max-width: 36em;
+  margin-top: 20px;
+}
+.sub .ttl .body a,
+.sub .qa7 .ay a {
+  color: #3f6a50;
+  text-underline-offset: 4px;
+}
+.sub .faq {
+  align-items: start;
+}
+.sub .faq h1 {
+  font-size: 56px;
+  line-height: 60px;
+  letter-spacing: -1.5px;
+}
+.home.sub .rw .fq {
+  font: inherit;
+  letter-spacing: 0;
+}
+.sub.home .faq .ac .ay p {
+  overflow-wrap: anywhere;
+}
+
+.sub .psts {
+  margin-top: 64px;
+  align-items: stretch;
+}
+.sub .pst {
+  text-decoration: none;
+  min-height: 320px;
+  padding: 32px;
+}
+.sub .pst h2 {
+  font: 500 36px/41px "Newsreader", Georgia, serif;
+  letter-spacing: -0.6px;
+}
+.sub .pst .srf {
+  margin-top: 12px !important;
+  max-width: 30em;
+}
+.sub .pst .r2t {
+  margin-top: 16px;
+}
+.sub .pst .go7 {
+  margin-top: auto;
+  padding-top: 28px;
+}
+@media (hover: hover) {
+  .sub .pst:hover {
+    background: #e3e0d8;
+  }
+}
+
+.sub .read7 > * {
+  max-width: 680px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.sub .read7 h1 {
+  font-size: 56px;
+  line-height: 60px;
+  letter-spacing: -1.5px;
+}
+.sub .read7 .ttl {
+  margin-bottom: 48px;
+}
+.sub .read7 .ttl .r2t {
+  margin-top: 20px;
+}
+.sub article p {
+  text-wrap: pretty;
+}
+.sub article .srf + .srf {
+  margin-top: 20px !important;
+}
+.sub article .pul {
+  margin: 44px 0;
+  text-wrap: balance;
+}
+.sub article .t24 {
+  margin-top: 32px;
+}
+.sub article .t24 + .t24 {
+  margin-top: 8px;
+}
+.sub .read7 .pst {
+  margin-top: 88px;
+  min-height: 0;
+}
+
+@media (max-width: 899px) {
+  .sub section:first-child {
+    padding-top: 112px;
+  }
+  .sub.home h1,
+  .sub .faq h1,
+  .sub .read7 h1 {
+    font-size: 40px;
+    line-height: 43px;
+    letter-spacing: -1px;
+  }
+  .sub .ttl .body {
+    margin-top: 14px;
+  }
+  .sub .psts {
+    margin-top: 36px !important;
+  }
+  .sub .pst {
+    min-height: 0;
+    padding: 24px 20px;
+  }
+  .sub .pst h2 {
+    font-size: 28px;
+    line-height: 33px;
+  }
+  .sub article .pul {
+    font-size: 28px;
+    line-height: 34px;
+    margin: 32px 0;
+  }
+  .sub .read7 .ttl {
+    margin-bottom: 32px;
+  }
+  .sub .read7 .pst {
+    margin-top: 56px;
   }
 }

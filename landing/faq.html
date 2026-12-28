@@ -13,9 +13,7 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" href="/favicon.ico" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <!-- The morning paper. This page carries no delivery dial, so unlike the
-         front page the value here is the palette the visitor actually gets. -->
-    <meta name="theme-color" content="#f6f4ee" />
+    <meta name="theme-color" content="#faf8f5" />
 
     <!-- Absolute URLs, because Open Graph requires them. This is the second
          page whose head names the domain, for the same reason index.html does.
@@ -44,36 +42,17 @@
     <meta name="twitter:image" content="https://norm.news/og.png?v=2" />
     <meta name="twitter:image:alt" content="Norm's Newsletter: a steaming mug beside the word Norm." />
 
-    <!-- Same reveal defeat as the front page: every element starts at opacity 0
-         and is revealed by script, so without this a visitor with JavaScript off
-         receives a complete document and sees a blank screen.
-
-         The accordion rule is the part specific to this page. The answers are
-         in the markup at every state, but they are collapsed by CSS, and a
-         reader with no JavaScript has no way to open them. Opening all of them
-         is the readable outcome, and the answers are the only reason to come
-         here. PROPOSED-SPEC-DISCOVERY.md section 15.2. -->
+    <!-- The page is prerendered and readable without script. What script opens,
+         this opens. -->
     <noscript>
       <style>
-        .impress,
-        .reveal {
-          opacity: 1 !important;
-          transform: none !important;
-          filter: none !important;
-        }
-        .nav-toggle {
-          display: none !important;
-        }
-        .site-nav {
-          display: flex !important;
-          flex-wrap: wrap;
-          justify-content: flex-end;
-        }
-        .faq-panel {
+        .home .ax {
           grid-template-rows: 1fr !important;
+        }
+        .home .ay {
           visibility: visible !important;
         }
-        .faq-mark {
+        .home .tv {
           display: none !important;
         }
       </style>

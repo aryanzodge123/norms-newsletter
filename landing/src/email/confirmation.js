@@ -1,0 +1,156 @@
+/* The one email a signup gets. functions/api/subscribe.js sends it.
+ *
+ * It lives here rather than beside the endpoint so scripts/preview-email.mjs
+ * can draw it without a signup, and because every file under functions/ is a
+ * candidate for a route.
+ *
+ * Voice standard (prompts/voice.md): short sentences, one idea each, no hype,
+ * and no em dashes anywhere (CLAUDE.md rule 7).
+ */
+
+export const SUBJECT = 'You’re on the list'
+
+const PREVIEW = 'We’ll email your invite. Here’s something to read until then.'
+
+/* The daily edition's site. The same address as THE_BRIEF in faq-content.js. */
+const EDITION = 'https://aryanzodge123.github.io/norms-newsletter/'
+
+export const TEXT = `You’re on the list
+
+Thanks for joining the Norm beta. We’ll email your invite as soon as it’s ready.
+
+Until then, we won’t fill your inbox. You’ll only hear from us when something
+real changes.
+
+Read it before the app opens
+
+Norm’s daily edition is free on the web, and so is every past one.
+${EDITION}
+
+You joined the beta list at norm.news. Reply with the word off and you’re
+removed.
+`
+
+/* The app's colours, light and dark (apps/mobile/src/theme/colors.js in the
+ * app's repository), and the design sheet's sizes: 36/41 for the title, 24/29
+ * for a heading, 18/28 for reading, 14/20 for a button, 13/18 for small text.
+ * Newsreader is for titles and reading, IBM Plex Sans for the rest. */
+const PAGE = '#FAF8F5'
+const INK = '#1A1917'
+const MUTED = '#5E5C58'
+const GREEN = '#3F6A50'
+const RULE = '#E6E3DD'
+
+const SERIF = "Newsreader,Georgia,'Times New Roman',serif"
+const SANS = "'IBM Plex Sans',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif"
+
+/* What the <style> block adds, for clients that read one. Every rule in it is
+ * an improvement on inline styles that already stand on their own.
+ *
+ * The fonts are loaded by Apple Mail, which is where most of a list for an
+ * iPhone app will open this. They come from norm.news itself. `@media screen`
+ * hides them from Outlook on Windows, which would otherwise answer a font it
+ * cannot load with Times. */
+const face = (origin, family, weight, file) =>
+  `@font-face{font-family:${family};font-style:normal;font-weight:${weight};src:url(${origin}/email/${file}.woff2) format('woff2')}`
+
+const styles = (origin) => `
+:root{color-scheme:light dark;supported-color-schemes:light dark}
+${
+  origin
+    ? `@media screen{
+${face(origin, 'Newsreader', 400, 'newsreader-400')}
+${face(origin, 'Newsreader', 500, 'newsreader-500')}
+${face(origin, "'IBM Plex Sans'", 400, 'plex-400')}
+${face(origin, "'IBM Plex Sans'", 600, 'plex-600')}
+}`
+    : ''
+}
+@media (max-width:480px){
+.wrap{padding:28px 20px 40px!important}
+}
+@media (prefers-color-scheme:dark){
+.page{background:#121211!important}
+.ink{color:#EAE8E3!important}
+.muted{color:#9E9B95!important}
+.rule{border-color:#2E2E2B!important}
+.card{background:#201F1E!important}
+.note{background:#2C2C29!important}
+.btn{background:#8DB59B!important}
+.btn a{color:#121211!important}
+}`
+
+/** Table layout and inline styles throughout, because that is the only thing
+ *  every mail client agrees on.
+ *
+ *  The picture is the opening card of the front page, a phone at 6:00 with the
+ *  edition on it. It is live text and table cells, so it still shows with
+ *  images blocked. The mug is the only image, and it is served from the
+ *  deployed site: `origin` unset leaves it out and loses nothing else. */
+export function html(origin) {
+  const mug = (size, alt) =>
+    origin
+      ? `<img src="${origin}/email/mug.png" width="${size}" height="${size}" alt="${alt}" style="display:block;border:0;width:${size}px;height:${size}px">`
+      : ''
+  const read = `margin:0;font-family:${SERIF};font-weight:400;font-size:18px;line-height:28px;color:${INK}`
+
+  return `<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="supported-color-schemes" content="light dark">
+<title>${SUBJECT}</title>
+<style>${styles(origin)}
+</style></head>
+<body class="page" style="margin:0;padding:0;background:${PAGE};-webkit-text-size-adjust:100%">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0">${PREVIEW}</div>
+<table role="presentation" class="page" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:${PAGE}">
+<tr><td class="wrap" align="center" style="padding:48px 24px 56px">
+<table role="presentation" width="520" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:520px;text-align:left">
+
+<tr><td>
+<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
+${origin ? `<td style="padding-right:12px">${mug(40, '')}</td>` : ''}
+<td class="ink" style="font-family:${SERIF};font-weight:500;font-size:24px;line-height:29px;color:${INK}">Norm</td>
+</tr></table>
+</td></tr>
+
+<tr><td style="padding-top:36px">
+<h1 class="ink" style="margin:0 0 14px;font-family:${SERIF};font-weight:500;font-size:36px;line-height:41px;letter-spacing:-0.02em;color:${INK}">You’re on the list</h1>
+<p class="ink" style="${read}">Thanks for joining the Norm beta. We’ll email your invite as soon as it’s ready.</p>
+</td></tr>
+
+<tr><td style="padding-top:28px">
+<table role="presentation" class="card" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:${INK};border-radius:24px">
+<tr><td align="center" style="padding:36px 14px 40px;font-family:${SERIF};font-weight:500;font-size:64px;line-height:64px;letter-spacing:-0.02em;color:#EAE8E3">6:00</td></tr>
+<tr><td style="padding:0 14px 14px">
+<table role="presentation" class="note" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:${PAGE};border-radius:18px"><tr>
+${origin ? `<td width="40" style="padding:14px 0 14px 14px">${mug(40, '')}</td>` : ''}
+<td style="padding:14px 12px;font-family:${SANS};font-size:16px;line-height:20px"><span class="ink" style="color:${INK};font-weight:600">Norm</span><br><span class="ink" style="color:${INK}">Your edition is ready</span></td>
+<td class="muted" align="right" valign="top" style="padding:14px 16px 14px 0;font-family:${SANS};font-size:13px;line-height:20px;color:${MUTED}">now</td>
+</tr></table>
+</td></tr>
+</table>
+</td></tr>
+
+<tr><td style="padding-top:28px">
+<p class="ink" style="${read}">Until then, we won’t fill your inbox. You’ll only hear from us when something real changes.</p>
+</td></tr>
+
+<tr><td style="padding-top:40px">
+<h2 class="ink" style="margin:0 0 8px;font-family:${SERIF};font-weight:500;font-size:24px;line-height:29px;letter-spacing:-0.01em;color:${INK}">Read it before the app opens</h2>
+<p class="ink" style="${read}">Norm’s daily edition is free on the web, and so is every past one.</p>
+<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin-top:20px"><tr>
+<td class="btn" bgcolor="${GREEN}" style="background:${GREEN};border-radius:24px"><a href="${EDITION}" style="display:inline-block;padding:14px 24px;font-family:${SANS};font-weight:600;font-size:14px;line-height:20px;color:${PAGE};text-decoration:none">Read the latest edition</a></td>
+</tr></table>
+</td></tr>
+
+<tr><td style="padding-top:44px">
+<p class="muted rule" style="margin:0;padding-top:18px;border-top:1px solid ${RULE};font-family:${SANS};font-size:13px;line-height:18px;color:${MUTED}">You joined the beta list at norm.news. Reply with the word off and you’re removed.</p>
+</td></tr>
+
+</table>
+</td></tr>
+</table>
+</body></html>`
+}

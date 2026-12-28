@@ -44,8 +44,7 @@ const load = async (pkg) => import(pathToFileURL(siteRequire.resolve(pkg)).href)
 const resvgMod = await load('@resvg/resvg-js')
 const { Resvg } = resvgMod.default ?? resvgMod
 
-// Simultaneously DESIGN.md section 3 and the default `morning` palette in
-// src/index.css.
+// DESIGN.md section 3.
 const PAPER = '#F6F4EE'
 
 const ICON = 180

@@ -1,6 +1,6 @@
 # landing/
 
-The marketing landing page for the **app**. React, Vite and Tailwind v4.
+The marketing landing page for the **app**. React and Vite.
 
 ## What governs this
 
@@ -44,8 +44,8 @@ it.
 
 The front page is "Version 7" from the Norm design canvas, drawn at 1440 and at
 402 and built here as one responsive page. It uses the app's own colours, with
-Newsreader and IBM Plex Sans. `/faq`, `/blog` and the posts still wear the
-older design, in `src/index.css`.
+Newsreader and IBM Plex Sans. `/faq`, `/blog` and the posts are made of the
+same parts and share its stylesheet.
 
 `public/og.png`, the shared-link card, is a supplied image and nothing
 generates it. `public/favicon.svg` and `favicon.ico` are byte copies of the
@@ -61,10 +61,13 @@ site's: the mug is one glyph across both front ends (DESIGN.md section 10).
 | `src/home/HeroCards.jsx` | the cards in the opening, once for a wide window and once for a narrow one |
 | `src/home/cards-motion.js` | which card comes on, where, and for how long |
 | `src/home/useWaitlist.js` | the form's states, shared by the form at the top and the one at the end |
-| `src/home/home.css` | all of its styles, scoped to `.home` |
+| `src/home/home.css` | the styles of every page, scoped to `.home`; what only the other pages use is at the end, under `.sub` |
 
-`src/chrome.jsx` is the bar, footer and reveal that `/faq`, `/blog` and the
-posts share. The front page uses none of it.
+`src/chrome.jsx` is what every page shares: the bar, the form, the last screen
+with the form and the footer on it, and a row that drops open.
+
+**The last screen is at least as tall as the window.** Shorter, and it stops
+below the bar at the end of the page with a pale strip showing between them.
 
 **Two breakpoints.** Below 1180px the opening stops being a scaled 1440-wide
 stage and becomes a column. Below 900px the rest takes the phone layout: the
@@ -174,6 +177,17 @@ nobody chose that, and it was turned off in the dashboard on 2026-08-24. The
 served file is now the one this build writes. Shipping a `robots.txt` is not
 what removed the block and could not have been.
 
+## The confirmation email
+
+`src/email/confirmation.js` holds its subject, its plain text and its HTML, and
+`functions/api/subscribe.js` sends it. To look at it without signing up, run
+`node scripts/preview-email.mjs` and open `email-preview.html`.
+
+It loads a mug and four font files from `/email/` on this site. Mail already
+sent keeps asking for those names, so add a new name rather than replace one.
+Without them, and in a client that blocks images, it falls back to Georgia and
+still reads whole. It follows a phone's dark mode where the mail app allows it.
+
 ## Things a reader should not mistake for spec
 
 - **The front page says "We'll email your invite."** That is one message to
@@ -239,7 +253,7 @@ before editing:
 
 The answers are also in the markup at every state, collapsed by CSS rather than
 by React. That is the point of the page and it is one edit away from being
-undone: see the comment at the top of `src/Accordion.jsx`.
+undone: see the comment at the top of `src/FaqPage.jsx`.
 
 ## Running it
 

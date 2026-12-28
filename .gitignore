@@ -20,3 +20,4 @@ landing/.prerender/
 # scripts/writer_eval.py reports. Regenerated per run, and they quote source
 # excerpts, so they are read locally and attached to a PR, never committed.
 eval-out/
+landing/email-preview.html

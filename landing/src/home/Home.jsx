@@ -1,10 +1,11 @@
 import { Fragment, useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { THE_BRIEF } from '../faq-content.js'
 import { NarrowDeck, WideDeck } from './HeroCards.jsx'
-import { Bookmark, Down, Mug, Right, Tick } from './icons.jsx'
+import { Bookmark, Right, Tick } from './icons.jsx'
 import { STAGE, reducedMotion, startNarrow, startWide } from './cards-motion.js'
 import { ASKS, EDITIONS, GLANCE, MAJOR, QUESTIONS, RUNNING_DAYS, STORIES, TOPIC_COLOR, WEEK, YOUR_STORIES } from './content.js'
 import { useWaitlist } from './useWaitlist.js'
+import { Bar, Fold, Join, SignupForm, goTo, isNarrow, smooth, useOpen } from '../chrome.jsx'
 
 /* The front page. Designed as "Version 7" on the Norm canvas.
  *
@@ -16,8 +17,6 @@ import { useWaitlist } from './useWaitlist.js'
  */
 
 const HEADLINE = STORIES[0].title
-const smooth = () => (reducedMotion() ? 'auto' : 'smooth')
-const isNarrow = () => matchMedia('(max-width: 899px)').matches
 
 const Topic = ({ name }) => (
   <span className="tp" style={{ color: TOPIC_COLOR[name] }}>
@@ -32,31 +31,6 @@ const Row = ({ s }) => (
     {s.meta && <p className="r2t">{s.meta}</p>}
   </div>
 )
-
-/* A row that opens under itself. The panel stays in the document while shut,
-   so find-in-page and a crawler both see it; home.css hides it from everyone
-   else with visibility, which also takes its controls out of the tab order. */
-function Fold({ id, label, open, onToggle, children, className = 'ac', bare = false }) {
-  return (
-    <div className={`${className}${open ? ' on' : ''}`}>
-      <button type="button" className="rw" aria-expanded={open} aria-controls={id} onClick={onToggle}>
-        {bare ? label : <span>{label}</span>}
-        <span className={open ? 'tv up' : 'tv'}>
-          <Down />
-        </span>
-      </button>
-      <div id={id} className={open ? 'ax op' : 'ax'}>
-        <div className="ay">{children}</div>
-      </div>
-    </div>
-  )
-}
-
-function useOpen(first = {}) {
-  const [open, setOpen] = useState(first)
-  const toggle = (k) => setOpen((o) => ({ ...o, [k]: !o[k] }))
-  return [open, toggle, setOpen]
-}
 
 /* Swaps what a pane shows with a short fade, so the change reads as one. */
 function useSwap(first) {
@@ -77,128 +51,7 @@ function useSwap(first) {
   return [value, swap, out ? 'swp out' : 'swp']
 }
 
-/* ------------------------------------------------------------------ the bar */
-
-const NAV = [
-  ['stories', 'Stories'],
-  ['edition', 'Edition'],
-  ['explore', 'Explore'],
-  ['ask', 'Ask Norm'],
-  ['newsletter', 'Newsletter'],
-]
-
-/* The bar takes the colour of the section under it. */
-const TINTS = { top: 'l', explore: 'p', ask: 'k', newsletter: 'l', join: 'g' }
-
-function goTo(id) {
-  const el = document.getElementById(id)
-  if (!el) return
-  const top = el.getBoundingClientRect().top + scrollY - (isNarrow() ? 24 : 0)
-  scrollTo({ top: id === 'top' ? 0 : top, behavior: smooth() })
-  /* Without this the page moves and the keyboard does not. */
-  el.focus({ preventScroll: true })
-}
-
-/* The hrefs stay real for a page whose script has not run, and for a
-   middle-click. The click is taken so the address stays the bare origin. */
-const jump = (id) => (e) => {
-  e.preventDefault()
-  goTo(id)
-}
-
-function Bar() {
-  const [tint, setTint] = useState('l')
-  const [formNear, setFormNear] = useState(true)
-
-  useEffect(() => {
-    let frame = 0
-    const read = () => {
-      frame = 0
-      let now = 'l'
-      for (const [id, t] of Object.entries(TINTS)) {
-        if (document.getElementById(id)?.getBoundingClientRect().top <= 40) now = t
-      }
-      const join = document.getElementById('join')?.getBoundingClientRect().top ?? Infinity
-      if (scrollY + innerHeight >= document.documentElement.scrollHeight - 60) now = 'g'
-      setTint(now)
-      /* No second Join button while a form is already in view. */
-      setFormNear(scrollY < 430 || join < innerHeight - 120)
-    }
-    const onScroll = () => {
-      frame ||= requestAnimationFrame(read)
-    }
-    read()
-    addEventListener('scroll', onScroll, { passive: true })
-    addEventListener('resize', onScroll)
-    return () => {
-      cancelAnimationFrame(frame)
-      removeEventListener('scroll', onScroll)
-      removeEventListener('resize', onScroll)
-    }
-  }, [])
-
-  return (
-    <header className={`hb h-${tint}`}>
-      <a className="logo" href="#top" aria-label="Norm, home" onClick={jump('top')}>
-        <Mug />
-        <span>Norm</span>
-      </a>
-      <nav aria-label="Main">
-        {NAV.map(([id, label]) => (
-          <a key={id} href={`#${id}`} onClick={jump(id)}>
-            {label}
-          </a>
-        ))}
-      </nav>
-      <a className={formNear ? 'btn sm hid' : 'btn sm'} href="#join" onClick={jump('join')}>
-        Join the beta
-      </a>
-    </header>
-  )
-}
-
 /* -------------------------------------------------------------- the opening */
-
-function SignupForm({ id, list }) {
-  if (list.done) {
-    return (
-      <p className="ok" role="status">
-        You’re on the list. We’ll email your invite.
-      </p>
-    )
-  }
-  return (
-    <>
-      <form className="form" onSubmit={list.submit} noValidate>
-        <label className="sr" htmlFor={id}>
-          Email address
-        </label>
-        <input
-          id={id}
-          type="email"
-          name="email"
-          autoComplete="email"
-          placeholder="you@example.com"
-          value={list.email}
-          onChange={list.change}
-          aria-invalid={list.wrong || undefined}
-          aria-describedby={`${id}-note`}
-          disabled={list.sending}
-        />
-        {/* The honeypot. Off screen rather than display: none, which is the
-            first thing a bot checks. Only something filling in every field in
-            the markup ever fills this one. */}
-        <input type="text" name="company" className="trap" tabIndex={-1} autoComplete="off" aria-hidden="true" />
-        <button type="submit" className="btn" disabled={list.sending} aria-busy={list.sending || undefined}>
-          Join the beta
-        </button>
-      </form>
-      <p className="note" id={`${id}-note`} role="status">
-        {list.note}
-      </p>
-    </>
-  )
-}
 
 /* The opening is a 1440-wide stage above 1180px, scaled as one to the window,
    and an ordinary column below it. The stage is as tall as the window allows
@@ -913,36 +766,12 @@ function Questions() {
   )
 }
 
-function Join({ list }) {
-  return (
-    <section className="dn7" id="join" tabIndex={-1}>
-      <h2>You’re caught up</h2>
-      <p className="body">This page has an end. So does your news.</p>
-      <SignupForm id="email-again" list={list} />
-      <footer>
-        <p className="ft7">
-          <a href="/blog">Blog</a>
-          <a href="/faq">All questions</a>
-          <a href={THE_BRIEF} target="_blank" rel="noopener">
-            The daily newsletter
-          </a>
-          <a href="mailto:norm@norm.news">norm@norm.news</a>
-        </p>
-        <p className="fp7">
-          Built by Aryan Zodge. Your email is only used to tell you about Norm, and it’s never sold or shared. Reply
-          OFF to any message and you’re removed.
-        </p>
-      </footer>
-    </section>
-  )
-}
-
 export default function Home() {
   const list = useWaitlist()
   const [sourcesAsked, setSourcesAsked] = useState(0)
   return (
     <div className="home">
-      <Bar />
+      <Bar front />
       <main>
         <Hero list={list} />
         <Stories sourcesAsked={sourcesAsked} />

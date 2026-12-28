@@ -1,7 +1,6 @@
 import { fileURLToPath } from 'node:url'
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
-import tailwindcss from '@tailwindcss/vite'
 
 /* Four entries, four documents. /faq and /blog are separate static pages
    rather than client routes: SPEC 15.1 (proposed) wants every word in the
@@ -13,7 +12,7 @@ import tailwindcss from '@tailwindcss/vite'
    /faq/, which would have pointed the canonical tag and the sitemap at a
    redirect. scripts/prerender.mjs then fills every root with static markup. */
 export default defineConfig({
-  plugins: [react(), tailwindcss()],
+  plugins: [react()],
   server: { port: 5201, strictPort: true },
   build: {
     rollupOptions: {
