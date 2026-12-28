@@ -45,7 +45,7 @@
   X-Robots-Tag: noindex, nofollow
   Cache-Control: public, max-age=0, must-revalidate
 
-# What the confirmation email loads: its mug and its four font files. A mail
+# What the confirmation email loads: its images and its four font files. A mail
 # app reads them from its own origin, which for a font needs the CORS header.
 # Not hashed, because mail already sent keeps asking for these names: to change
 # one, add a new name and leave the old file.

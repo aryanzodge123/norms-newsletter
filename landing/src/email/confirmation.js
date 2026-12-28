@@ -74,19 +74,35 @@ ${face(origin, "'IBM Plex Sans'", 600, 'plex-600')}
 .ink{color:#EAE8E3!important}
 .muted{color:#9E9B95!important}
 .rule{border-color:#2E2E2B!important}
-.card{background:#201F1E!important}
-.note{background:#2C2C29!important}
 .btn{background:#8DB59B!important}
 .btn a{color:#121211!important}
 }`
 
+/* Norm being followed, the way the app follows a running story. A GIF, because
+ * that is the one moving picture mail apps play. It is ten seconds and loops.
+ *
+ * Apple Mail picks from the <source>s: the dark one, and a still for a reader
+ * who has asked for less motion. Gmail drops them and shows the <img>. Outlook
+ * on Windows shows the first frame, which is the mug and the name. */
+const follow = (origin) => {
+  if (!origin) return ''
+  const src = (media, file) => `<source media="${media}" srcset="${origin}/email/${file}">`
+  const DARK = '(prefers-color-scheme:dark)'
+  const CALM = '(prefers-reduced-motion:reduce)'
+  return `<tr><td style="padding-top:28px"><picture>
+${src(`${DARK} and ${CALM}`, 'follow-dark-still.png')}
+${src(DARK, 'follow-dark.gif')}
+${src(CALM, 'follow-still.png')}
+<img src="${origin}/email/follow.gif" width="520" alt="You’re following Norm" style="display:block;border:0;width:100%;max-width:520px;height:auto;border-radius:24px">
+</picture></td></tr>
+`
+}
+
 /** Table layout and inline styles throughout, because that is the only thing
  *  every mail client agrees on.
  *
- *  The picture is the opening card of the front page, a phone at 6:00 with the
- *  edition on it. It is live text and table cells, so it still shows with
- *  images blocked. The mug is the only image, and it is served from the
- *  deployed site: `origin` unset leaves it out and loses nothing else. */
+ *  The images are served from the deployed site. `origin` unset leaves them
+ *  out, and nothing the words need goes with them. */
 export function html(origin) {
   const mug = (size, alt) =>
     origin
@@ -120,19 +136,7 @@ ${origin ? `<td style="padding-right:12px">${mug(40, '')}</td>` : ''}
 <p class="ink" style="${read}">Thanks for joining the Norm beta. We’ll email your invite as soon as it’s ready.</p>
 </td></tr>
 
-<tr><td style="padding-top:28px">
-<table role="presentation" class="card" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:${INK};border-radius:24px">
-<tr><td align="center" style="padding:36px 14px 40px;font-family:${SERIF};font-weight:500;font-size:64px;line-height:64px;letter-spacing:-0.02em;color:#EAE8E3">6:00</td></tr>
-<tr><td style="padding:0 14px 14px">
-<table role="presentation" class="note" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:${PAGE};border-radius:18px"><tr>
-${origin ? `<td width="40" style="padding:14px 0 14px 14px">${mug(40, '')}</td>` : ''}
-<td style="padding:14px 12px;font-family:${SANS};font-size:16px;line-height:20px"><span class="ink" style="color:${INK};font-weight:600">Norm</span><br><span class="ink" style="color:${INK}">Your edition is ready</span></td>
-<td class="muted" align="right" valign="top" style="padding:14px 16px 14px 0;font-family:${SANS};font-size:13px;line-height:20px;color:${MUTED}">now</td>
-</tr></table>
-</td></tr>
-</table>
-</td></tr>
-
+${follow(origin)}
 <tr><td style="padding-top:28px">
 <p class="ink" style="${read}">Until then, we won’t fill your inbox. You’ll only hear from us when something real changes.</p>
 </td></tr>

@@ -183,7 +183,10 @@ what removed the block and could not have been.
 `functions/api/subscribe.js` sends it. To look at it without signing up, run
 `node scripts/preview-email.mjs` and open `email-preview.html`.
 
-It loads a mug and four font files from `/email/` on this site. Mail already
+The picture in it is a ten second GIF of Norm being followed, light and dark,
+with a still of each for a reader who asks for less motion.
+
+It loads its images and four font files from `/email/` on this site. Mail already
 sent keeps asking for those names, so add a new name rather than replace one.
 Without them, and in a client that blocks images, it falls back to Georgia and
 still reads whole. It follows a phone's dark mode where the mail app allows it.
