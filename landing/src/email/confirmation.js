@@ -78,8 +78,21 @@ ${face(origin, "'IBM Plex Sans'", 600, 'plex-600')}
 .btn a{color:#121211!important}
 }`
 
+/* The front page's mug and name, as a picture so both are drawn right in every
+ * mail app. Its edge is a hairline of the page's colour, unseen on the page: it
+ * keeps the ink readable where Gmail darkens the page and not the picture. */
+const logo = (origin) =>
+  origin
+    ? `<picture>
+<source media="(prefers-color-scheme:dark)" srcset="${origin}/email/logo-dark.png">
+<img src="${origin}/email/logo.png" width="95" height="36" alt="Norm" style="display:block;border:0;width:95px;height:36px">
+</picture>`
+    : 'Norm'
+
 /* Norm being followed, the way the app follows a running story. A GIF, because
  * that is the one moving picture mail apps play. It is ten seconds and loops.
+ * The banner is pressed as one piece: the mug itself does not move. ?v= goes up
+ * when the pictures change, since mail apps hold on to the old ones.
  *
  * Apple Mail picks from the <source>s: the dark one, and a still for a reader
  * who has asked for less motion. Gmail drops them and shows the <img>. Outlook
@@ -90,10 +103,10 @@ const follow = (origin) => {
   const DARK = '(prefers-color-scheme:dark)'
   const CALM = '(prefers-reduced-motion:reduce)'
   return `<tr><td style="padding-top:28px"><picture>
-${src(`${DARK} and ${CALM}`, 'follow-dark-still.png')}
-${src(DARK, 'follow-dark.gif')}
-${src(CALM, 'follow-still.png')}
-<img src="${origin}/email/follow.gif" width="520" alt="You’re following Norm" style="display:block;border:0;width:100%;max-width:520px;height:auto;border-radius:24px">
+${src(`${DARK} and ${CALM}`, 'follow-dark-still.png?v=2')}
+${src(DARK, 'follow-dark.gif?v=2')}
+${src(CALM, 'follow-still.png?v=2')}
+<img src="${origin}/email/follow.gif?v=2" width="520" alt="You’re following Norm" style="display:block;border:0;width:100%;max-width:520px;height:auto;border-radius:24px">
 </picture></td></tr>
 `
 }
@@ -104,10 +117,6 @@ ${src(CALM, 'follow-still.png')}
  *  The images are served from the deployed site. `origin` unset leaves them
  *  out, and nothing the words need goes with them. */
 export function html(origin) {
-  const mug = (size, alt) =>
-    origin
-      ? `<img src="${origin}/email/mug.png" width="${size}" height="${size}" alt="${alt}" style="display:block;border:0;width:${size}px;height:${size}px">`
-      : ''
   const read = `margin:0;font-family:${SERIF};font-weight:400;font-size:18px;line-height:28px;color:${INK}`
 
   return `<!doctype html>
@@ -124,12 +133,7 @@ export function html(origin) {
 <tr><td class="wrap" align="center" style="padding:48px 24px 56px">
 <table role="presentation" width="520" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:520px;text-align:left">
 
-<tr><td>
-<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
-${origin ? `<td style="padding-right:12px">${mug(40, '')}</td>` : ''}
-<td class="ink" style="font-family:${SERIF};font-weight:500;font-size:24px;line-height:29px;color:${INK}">Norm</td>
-</tr></table>
-</td></tr>
+<tr><td class="ink" style="font-family:${SERIF};font-weight:500;font-size:24px;line-height:29px;color:${INK}">${logo(origin)}</td></tr>
 
 <tr><td style="padding-top:36px">
 <h1 class="ink" style="margin:0 0 14px;font-family:${SERIF};font-weight:500;font-size:36px;line-height:41px;letter-spacing:-0.02em;color:${INK}">You’re on the list</h1>
