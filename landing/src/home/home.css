@@ -1875,87 +1875,6 @@
 .ie10 {
   padding: 4px 14px 16px;
 }
-.x1 {
-  height: 214px;
-  position: relative;
-  overflow: hidden;
-}
-.x1 .ck {
-  font: 500 56px/62px "Newsreader", Georgia, serif;
-  text-align: center;
-  margin-top: 8px !important;
-  display: grid;
-  font-variant-numeric: tabular-nums;
-}
-.x1 .ck span {
-  grid-area: 1/1;
-  transition: opacity .25s,transform .4s cubic-bezier(.22,1,.36,1);
-}
-.x1 .psh1 {
-  position: absolute;
-  left: 14px;
-  right: 14px;
-  bottom: 14px;
-  background: #FAF8F5;
-  color: #1A1917;
-  border-radius: 20px;
-  padding: 14px;
-  display: flex;
-  gap: 12px;
-  align-items: center;
-  transition: transform .6s cubic-bezier(.22,1,.36,1),opacity .3s;
-}
-.x1 .ic {
-  width: 42px;
-  height: 42px;
-  border-radius: 11px;
-  background: #3F6A50;
-  color: #FAF8F5;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex: none;
-}
-.x1 .ic svg {
-  position: static !important;
-  margin: auto !important;
-  display: block;
-  transform: none !important;
-}
-.x1 .psh1 p {
-  flex: 1;
-  display: grid;
-  grid-template-columns: 1fr auto;
-  font-size: 14px;
-  line-height: 20px;
-}
-.x1 b {
-  font-family: "IBM Plex Sans", system-ui, sans-serif;
-  font-weight: 400;
-}
-.x1 .psh1 i {
-  font-style: normal;
-  color: #5E5C58;
-}
-.x1 .psh1 p span {
-  grid-column: 1/3;
-}
-.x1 .a {
-  opacity: 0;
-  transform: translateY(-14px);
-}
-.mv [data-p="0"] .x1 .a {
-  opacity: 1;
-  transform: none;
-}
-.mv [data-p="0"] .x1 .b {
-  opacity: 0;
-  transform: translateY(14px);
-}
-.mv :is([data-p="0"],[data-p="1"]) .psh1 {
-  transform: translateY(110px);
-  opacity: 0;
-}
 
 @keyframes lipop {0%{transform:scale(1)}45%{transform:scale(1.25)}100%{transform:scale(1)}}
 @keyframes lispin {to{transform:rotate(360deg)}}
@@ -2131,13 +2050,6 @@
   }
   .home.home .ak8 .ci8 {
     padding: 9px 14px;
-  }
-  .home.home .x1 {
-    height: 200px;
-  }
-  .home.home .x1 .ck {
-    font-size: 48px;
-    line-height: 54px;
   }
   .home.home .hero.mv .ak8[data-p="0"] {
     clip-path: inset(264px 0 0 round 38px);
@@ -2705,7 +2617,7 @@ body {
   transform-origin: 50% 0;
 }
 .home .fit .mid {
-  top: calc((var(--stage-h, 900px) - 398px) / 2 - 15px);
+  top: calc((var(--stage-h, 900px) - 354px) / 2 - 15px);
 }
 .home .pz8 {
   right: calc(var(--gutter) - 12px);
@@ -2797,6 +2709,12 @@ body {
 
 /* The smallest phones. */
 @media (max-width: 359px) {
+  .home.home .hero.hero {
+    height: 816px;
+  }
+  .home.home .hero .dg8 .pw {
+    top: 412px !important;
+  }
   .home.home .hero h1 {
     font-size: 44px;
     line-height: 45px;
@@ -2982,5 +2900,166 @@ body {
   }
   .sub .read7 .pst {
     margin-top: 56px;
+  }
+}
+
+/* 6. ---------------------------------------------- the type on a wide window
+
+   The drawing's sizes read large on a laptop. These follow what app and SaaS
+   landing pages use, measured at 1470px in December 2026 (heyclicky,
+   Squarespace, Unbounce, Linear, Stripe, Notion, Granola): a title of 44 to 88,
+   section headings of 32 to 54, reading at 15 to 18 and a menu at 13 to 18.
+   Phones keep section 3's sizes. */
+@media (min-width: 900px) {
+  .home.home {
+    font-size: 16px;
+    line-height: 26px;
+  }
+  .home.home section {
+    padding-top: 96px;
+    padding-bottom: 96px;
+  }
+  .home.home h2 {
+    font-size: 44px;
+    line-height: 48px;
+    letter-spacing: -1px;
+  }
+  .home.home .t36 {
+    font-size: 30px;
+    line-height: 36px;
+    letter-spacing: -0.4px;
+  }
+  .home.home .t24 {
+    font-size: 21px;
+    line-height: 27px;
+    letter-spacing: -0.2px;
+  }
+  .home.home :is(.body, .lead, .or7 p, .ans) {
+    font-size: 17px;
+    line-height: 27px;
+  }
+  .home.home .srf {
+    font-size: 17px;
+    line-height: 27px;
+  }
+  .home.home :is(.r1, .ct7) {
+    font-size: 16px;
+    line-height: 23px;
+  }
+  .home.home :is(.ac .rw, .rdr h4, .uq, .sts p) {
+    font-size: 16px;
+    line-height: 24px;
+  }
+  .home.home .days button {
+    font-size: 16px;
+  }
+  .home.home .fol {
+    height: 40px;
+    width: 118px;
+    border-radius: 20px;
+    font-size: 16px !important;
+    line-height: 40px !important;
+  }
+  .home.home .btn {
+    height: 46px;
+    padding: 0 20px;
+    border-radius: 23px;
+    font-size: 16px;
+  }
+  .home.home .form input,
+  .home.home .dn7 .form input {
+    font-size: 16px;
+  }
+  .home.home .hb {
+    height: 68px;
+    margin-bottom: -68px;
+    font-size: 15px;
+  }
+  .home.home .hb nav {
+    gap: 24px;
+  }
+  .home.home .hb .logo {
+    font-size: 22px;
+  }
+  .home.home .hb .btn.sm {
+    height: 38px;
+    padding: 0 16px;
+    border-radius: 19px;
+    font-size: 15px;
+  }
+  /* Shorter type, so the cards that hold it are shorter too. */
+  .home.home .rdr {
+    height: 580px;
+  }
+  .home.home .dk {
+    height: 440px;
+  }
+  .home.home .ed7c {
+    height: 560px;
+  }
+  .home.home .x7 > .card {
+    min-height: 372px;
+  }
+  .home.home .bt7 {
+    margin-top: 10px;
+  }
+  .home.home .dn7 {
+    padding-top: 136px;
+  }
+  .home.home .dn7 h2 {
+    font-size: clamp(64px, 5.8vw, 84px);
+    line-height: 1;
+    letter-spacing: -2.8px;
+  }
+  .home.home .ok {
+    font-size: 21px;
+    line-height: 27px;
+  }
+  .sub.home.home h1 {
+    font-size: 56px;
+    line-height: 60px;
+    letter-spacing: -1.6px;
+  }
+  .sub.home.home .faq h1,
+  .sub.home.home .read7 h1 {
+    font-size: 44px;
+    line-height: 49px;
+    letter-spacing: -1px;
+  }
+  .sub.home.home .pst h2 {
+    font-size: 28px;
+    line-height: 34px;
+  }
+  .home.sub.home .rw .fq {
+    font: inherit;
+    letter-spacing: 0;
+  }
+  .sub.home.home section:first-child {
+    padding-top: 144px;
+  }
+}
+@media (min-width: 1180px) {
+  .home.home .hero h1 {
+    font-size: 84px;
+    line-height: 84px;
+    letter-spacing: -2.9px;
+  }
+  .home.home section.hero {
+    padding: 0;
+  }
+  .home.home .hero .pz8 {
+    margin-top: -4px;
+  }
+  /* The floating cards come down with the page, whole. Widths: WIDE_ZOOM. */
+  .home .dg8.wide .pi {
+    zoom: 0.88;
+  }
+  .home.home .dg8.wide .t24 {
+    font-size: 24px;
+    line-height: 30px;
+  }
+  .home.home .dg8.wide :is(.r1, .uq, .ct7) {
+    font-size: 18px;
+    line-height: 25px;
   }
 }

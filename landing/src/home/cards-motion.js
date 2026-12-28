@@ -25,11 +25,6 @@ const canHover = () => typeof matchMedia !== 'function' || matchMedia('(hover: h
 const all = (el, s) => [...el.querySelectorAll(s)]
 
 const ACTS = {
-  ready(el) {
-    const phase = (n) => () => el.setAttribute('data-p', n)
-    return [[0, phase(0)], [1500, phase(1)], [2000, phase(2)]]
-  },
-
   running(el) {
     const days = all(el, '.tl8 span')
     const titles = all(el, '.tx8 p')

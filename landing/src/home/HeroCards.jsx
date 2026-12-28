@@ -1,5 +1,5 @@
 import { memo } from 'react'
-import { Bookmark, Mug, ThinkingMug, Tick } from './icons.jsx'
+import { Bookmark, ThinkingMug, Tick } from './icons.jsx'
 import { CARDS, TOPIC_COLOR, WEEK } from './content.js'
 
 /* The cards around the title.
@@ -16,27 +16,6 @@ import { CARDS, TOPIC_COLOR, WEEK } from './content.js'
  */
 
 const { stories } = CARDS
-
-const Ready = () => (
-  <div className="rd9" data-act="ready" data-p="2">
-    <div className="pc ink x1">
-      <p className="ck">
-        <span className="a">5:59</span>
-        <span className="b">6:00</span>
-      </p>
-      <div className="psh1">
-        <span className="ic">
-          <Mug size={20} />
-        </span>
-        <p>
-          <b>Norm</b>
-          <i>now</i>
-          <span>Your edition is ready</span>
-        </p>
-      </div>
-    </div>
-  </div>
-)
 
 const Headline = () => (
   <div className="pc ink">
@@ -218,9 +197,10 @@ const CaughtUp = () => (
 
 /* The wide deck, in the order the cards are first dealt. `g` is a group:
    cards about the same kind of thing, capped so the page never shows three
-   sports cards at once. */
+   sports cards at once. Widths are as drawn; home.css shows the deck at
+   WIDE_ZOOM, so a card takes that much of its width on the page. */
+const WIDE_ZOOM = 0.88
 const WIDE = [
-  { w: 312, el: <Ready /> },
   { w: 330, g: 'rocket', el: <Ask a={CARDS.asks[0]} /> },
   { w: 294, el: <Week /> },
   { w: 262, g: 'sport', el: <HeatingUp /> },
@@ -242,7 +222,7 @@ const WIDE = [
 /* The narrow deck: one group of cards at a time, and how long it stays in ms.
    Each is long enough for its own animation to finish and be read. */
 const NARROW = [
-  [5200, <><Ready /><Story s={stories.dams} /></>],
+  [4900, <><CaughtUp /><Story s={stories.dams} /></>],
   [10000, <Ask a={CARDS.asks[0]} />],
   [4800, <><Headline /><Story s={stories.sand} /></>],
   [4500, <Week />],
@@ -251,14 +231,14 @@ const NARROW = [
   [7600, <Major />],
   [4900, <><Follow /><Story s={stories.phob} /></>],
   [9500, <Ask a={CARDS.asks[1]} />],
-  [4600, <><HeatingUp /><CaughtUp /></>],
+  [4600, <><HeatingUp /><Story s={stories.math} /></>],
 ]
 
 export const WideDeck = memo(function WideDeck() {
   return (
     <div className="dg8 wide" aria-hidden="true" data-nosnippet="">
       {WIDE.map(({ w, g, el }, i) => (
-        <div key={i} className="pw" data-g={g} style={{ width: w }}>
+        <div key={i} className="pw" data-g={g} style={{ width: Math.round(w * WIDE_ZOOM) }}>
           <div className="pi">{el}</div>
         </div>
       ))}
