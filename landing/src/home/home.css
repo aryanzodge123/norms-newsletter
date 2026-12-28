@@ -2988,8 +2988,47 @@ body {
     font-size: 15px;
   }
   /* Shorter type, so the cards that hold it are shorter too. */
+  /* The heading and the whole open story fit the window together, from the
+     bar's Stories link: 180px above the card and 32 below. A story longer than
+     the card scrolls inside it, under a fade at its foot. */
+  .home.home #stories .h2c {
+    margin-top: 36px;
+  }
   .home.home .rdr {
-    height: 580px;
+    height: clamp(400px, calc(100vh - 212px), 548px);
+    height: clamp(400px, calc(100svh - 212px), 548px);
+  }
+  .home.home .rdr::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 28px;
+    background: linear-gradient(rgba(237, 234, 227, 0), #edeae3);
+    pointer-events: none;
+  }
+  .home.home .scr7 {
+    padding: 22px 24px 20px;
+  }
+  .home.home .rdr .t36 {
+    font-size: 27px;
+    line-height: 32px;
+    margin: 2px 0 6px;
+  }
+  .home.home .rdr h4 {
+    margin-top: 16px;
+  }
+  .home.home .rdr .srf {
+    font-size: 16px;
+    line-height: 25px;
+  }
+  .home.home .rdr .ac:first-of-type {
+    margin-top: 10px;
+  }
+  .home.home .rdr .ac .rw {
+    padding-top: 10px !important;
+    padding-bottom: 10px !important;
   }
   .home.home .dk {
     height: 440px;
