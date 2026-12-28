@@ -1,4 +1,4 @@
-import { Footer, Header, Reveal } from './App.jsx'
+import { Footer, Header, Reveal } from './chrome.jsx'
 import { POSTS } from './blog-content.js'
 
 /* /blog, the index.

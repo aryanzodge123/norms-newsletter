@@ -1,4 +1,4 @@
-import { Footer, Header, Reveal } from './App.jsx'
+import { Footer, Header, Reveal } from './chrome.jsx'
 import { postBySlug } from './blog-content.js'
 
 /* One post, as its own document.

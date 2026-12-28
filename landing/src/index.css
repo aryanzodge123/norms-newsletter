@@ -443,7 +443,7 @@ body {
 /* ---- the phone menu ------------------------------------------------------
    Viewport-sized rather than panel-sized, which is what separates it from the
    TopicStudio overlay it otherwise resembles: fixed, above the bar, and the
-   body stops scrolling underneath it (App.jsx owns that part). */
+   body stops scrolling underneath it (chrome.jsx owns that part). */
 
 .nav-sheet {
   position: fixed;

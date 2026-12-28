@@ -1,8 +1,8 @@
 /* The FAQ copy, and the only place it is written.
  *
- * Four things read this file: the homepage teaser (App.jsx, the five items
- * flagged `teaser`), the /faq page (FaqPage.jsx, all of them, in this order),
- * the FAQPage JSON-LD, and the "Common questions" block in llms.txt. The last
+ * Three things read this file: the /faq page (FaqPage.jsx, all of them, in this
+ * order), the FAQPage JSON-LD, and the "Common questions" block in llms.txt. The
+ * front page has its own five short questions, in home/content.js. The last
  * two are composed from these strings at build time rather than restated
  * beside them, for the reason SPEC 15.3 (proposed) gives about llms.txt: a
  * hand-maintained copy of text that changes is a copy that stops being true,
@@ -23,7 +23,7 @@
  * footer link row and by the origin-story answer below. */
 export const THE_BRIEF = 'https://aryanzodge123.github.io/norms-newsletter/'
 
-/* `teaser: true` puts an item on the homepage. `link` turns one substring of
+/* `link` turns one substring of
  * the answer into an anchor at render time: the answer stays a single plain
  * string, so the structured data and llms.txt carry the same words a reader
  * sees, with no second copy to drift. */
@@ -53,7 +53,6 @@ export const FAQ_ITEMS = [
   },
   {
     q: 'Is this AI-written, or is there a real person behind it?',
-    teaser: true,
     link: { text: 'aryanzodge123.github.io/norms-newsletter', href: THE_BRIEF },
     a:
       'Norm assembles and files each edition, but this isn’t a landing page for an idea ' +
@@ -66,11 +65,7 @@ export const FAQ_ITEMS = [
       'running, methodology and all, at aryanzodge123.github.io/norms-newsletter.',
   },
   {
-    /* Verbatim NORM_POINTS (App.jsx), which the Norm section already renders.
-       Restated here rather than imported: this file must not depend on the
-       page's components, and the two say the same thing on purpose. */
     q: 'What does “Ask Norm” actually have access to?',
-    teaser: true,
     a:
       'Only your editions, and the sources behind them. Not the open internet. Every ' +
       'lookup is scoped to one reader on the server, and the sandbox it runs in holds no ' +
@@ -92,7 +87,6 @@ export const FAQ_ITEMS = [
   },
   {
     q: 'Can I change my topics and length later?',
-    teaser: true,
     a:
       'Yes. Every topic carries its own weight, from “nice to have” to “keep me current,” ' +
       'and you can drag the running order, adjust length, or add a new section any time. ' +
@@ -101,7 +95,6 @@ export const FAQ_ITEMS = [
   },
   {
     q: 'What time do I get my edition?',
-    teaser: true,
     a:
       'Whenever you tell it to arrive. Pick a time, and both the edition and the app ' +
       'itself switch to match: an evening read comes in the dark palette, the way you’d ' +
@@ -109,12 +102,9 @@ export const FAQ_ITEMS = [
   },
   {
     q: 'When does it launch, and what happens to my email if I sign up?',
-    teaser: true,
     a:
       'Norm is in the final stretch of being built. Your email is used only to tell you ' +
       'how it’s coming along and when it opens. It is never sold, shared, or used to ' +
       'advertise anything. Reply to any message with the word OFF and you’re removed.',
   },
 ]
-
-export const FAQ_TEASER = FAQ_ITEMS.filter((item) => item.teaser)

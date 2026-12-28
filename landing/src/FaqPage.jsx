@@ -1,4 +1,4 @@
-import { Footer, Header, Reveal } from './App.jsx'
+import { Footer, Header, Reveal } from './chrome.jsx'
 import Accordion from './Accordion.jsx'
 import { FAQ_ITEMS, THE_BRIEF } from './faq-content.js'
 
@@ -11,7 +11,7 @@ import { FAQ_ITEMS, THE_BRIEF } from './faq-content.js'
  * exactly as App is written into dist/index.html.
  *
  * Header and Footer are imported rather than reimplemented, so the pages
- * cannot drift. The import runs one way: App.jsx knows nothing about this file.
+ * cannot drift. The import runs one way: chrome.jsx knows nothing about this file.
  *
  * No delivery dial on this page, so nothing sets data-tod on the root and the
  * :root palette applies. That is the morning paper, which is the right default

@@ -38,7 +38,7 @@ way for this site to be broken for weeks without anyone noticing.
 Here is the chain. `functions/api/subscribe.js` writes the address to the
 database **first**, then tries to send the confirmation. If the send fails, it
 still answers the browser with success and leaves the `emailed_at` column empty.
-The page, in `src/App.jsx`, shows its thank-you state for any successful
+The page, in `src/home/useWaitlist.js`, shows its thank-you state for any successful
 response.
 
 That is correct, and the reasoning is worth understanding rather than just
@@ -343,7 +343,7 @@ the failure modes differ and it is worth knowing which cliff you would fall off.
 | **Form submissions** | 100,000 / day, resets midnight UTC | Cloudflare error 1027, the form stops working |
 | **Resend** | 100 / day, 3,000 / month, 1 domain | Sends are refused, `emailed_at` stays empty, signups still recorded |
 | **Database size** | 500 MB | Not reachable. An email address is ~40 bytes. |
-| **Files in a deploy** | 20,000 files, 25 MiB each | Nothing is close. The largest are the six hero stills at about 300 KB together, which replaced a 1.5 MB video |
+| **Files in a deploy** | 20,000 files, 25 MiB each | Nothing is close. The largest is `prototype.html` at about 4 MB |
 
 The realistic risk is **Resend's 100 a day**, and only from abuse rather than
 success. Two protections already exist and are worth understanding because they

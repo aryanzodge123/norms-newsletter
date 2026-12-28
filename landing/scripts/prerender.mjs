@@ -34,11 +34,10 @@ const TMP = join(LANDING, '.prerender')
 const SITE_ORIGIN = 'https://norm.news'
 const CONTACT = 'norm@norm.news'
 
-/* React warns on useLayoutEffect during a server render. There are two of them
- * and both are measurement code that correctly does nothing here: the FLIP
- * reorder in TopicStudio (App.jsx:529) and the ResizeObserver in PressFloor
- * (App.jsx:1157). The filter is narrow on purpose, so a real error still
- * reaches the build log. */
+/* React warns on useLayoutEffect during a server render. The one on the front
+ * page measures the opening before it is painted and correctly does nothing
+ * here. The filter is narrow on purpose, so a real error still reaches the
+ * build log. */
 const realError = console.error
 console.error = (...args) => {
   if (typeof args[0] === 'string' && args[0].includes('useLayoutEffect does nothing on the server')) return
@@ -64,7 +63,7 @@ await build({
 })
 
 const mod = await import(pathToFileURL(join(TMP, 'entry-server.mjs')).href)
-const { App, FaqPage, BlogPage, PostPage, POSTS, FAQ_ITEMS, BENEFITS, NS_TOPICS, NS_LEN, STOPS, STAGES, NORM_POINTS } = mod
+const { Home, FaqPage, BlogPage, PostPage, POSTS, FAQ_ITEMS, FEATURES, QUESTIONS } = mod
 
 const decode = (s) =>
   s.replace(/&middot;/g, '·').replace(/&rsquo;/g, '’').replace(/&amp;/g, '&').trim()
@@ -129,7 +128,7 @@ const SITE = `${SITE_ORIGIN}/#website`
 const PAGES = [
   {
     name: 'index',
-    component: App,
+    component: Home,
     file: 'index.html',
     floor: 10000,
     graph: ({ TITLE, DESCRIPTION }) => [
@@ -170,7 +169,7 @@ const PAGES = [
         description: DESCRIPTION,
         url: `${SITE_ORIGIN}/`,
         publisher: { '@id': ORG },
-        featureList: BENEFITS.map(([benefit]) => benefit.replace(/\.$/, '')),
+        featureList: FEATURES.map(([feature]) => feature),
       },
     ],
   },
@@ -338,13 +337,9 @@ ${SITEMAP.map(
 `,
 )
 
-/* llms.txt is composed from the page's own copy constants rather than written
- * beside them. A hand-maintained summary of a page that changes is a summary
- * that stops being true, and nothing in the build would catch it.
- *
- * NS_TOPICS carries a `meta` field ("3 today") that is demo data on a mock
- * screen. Only the names are used, so this file states nothing it cannot
- * stand behind. */
+/* llms.txt is composed from the pages' own copy rather than written beside it.
+ * A hand-maintained summary of a page that changes is a summary that stops
+ * being true, and nothing in the build would catch it. */
 const bullet = (head, body) => `- **${head.replace(/\.$/, '')}.** ${body}`
 
 writeFileSync(
@@ -353,38 +348,20 @@ writeFileSync(
 
 > ${decode((readFileSync(join(DIST, 'index.html'), 'utf8').match(/<meta\s+name="description"\s+content="([\s\S]*?)"/) || [])[1])}
 
-Norm's Newsletter is a news product, not a feed. A reader picks the sections
-they care about and how long they want to read. Norm collects from a fixed list
-of sources around the clock, clusters the duplicate coverage, scores what is
-left, writes each story from its sources, and delivers one edition at the time
-the reader chose. The edition ends. There is no infinite scroll and no
-algorithmic timeline.
+Norm is a news app, not a feed. A reader picks the topics they care about and
+how many stories they want. Norm groups what different outlets reported about
+the same event, scores how much it matters, and writes a short version with its
+sources. The edition ends. There is no infinite scroll.
 
-Status: not yet released. The site collects a waiting list.
+Status: in beta, for iPhone, by invite. The site collects a waiting list.
 
 ## What it does
 
-${BENEFITS.map(([b, why]) => bullet(b, why)).join('\n')}
+${FEATURES.map(([head, body]) => bullet(head, body)).join('\n')}
 
-## How an edition is made
+## In short
 
-${STAGES.map(([n, label, note]) => bullet(`${n} ${label}`, note)).join('\n')}
-
-## Sections a reader can choose
-
-${NS_TOPICS.map((t) => t.name).join(', ')}.
-
-## How long an edition runs
-
-${NS_LEN.map((l) => bullet(`${l.label}, about ${l.stories} stories`, l.note)).join('\n')}
-
-## When it arrives
-
-${STOPS.map(([time, tod, note]) => bullet(`${time}, ${tod}`, note)).join('\n')}
-
-## Asking Norm about the news
-
-${NORM_POINTS.map(([head, body]) => bullet(head, body)).join('\n')}
+${QUESTIONS.map(({ q, a }) => `### ${q}\n\n${a}`).join('\n\n')}
 
 ## Common questions
 
