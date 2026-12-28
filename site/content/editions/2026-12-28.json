@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-28",
+  "edition_number": 203,
+  "edition_type": "fallback",
+  "notice": "Today's brief is a short one. The usual edition could not be built, so here are the stories that ranked highest, with links to the sources. Full service resumes tomorrow.",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+      "score": 9,
+      "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+      "source": "npr_world"
+    },
+    {
+      "rank": 2,
+      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "score": 7,
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 3,
+      "title": "Greaves makes history with win to reach last 16",
+      "score": 6,
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_sport"
+    },
+    {
+      "rank": 4,
+      "title": "Trump says he won't sign AI chips export control bill but it will become law without him",
+      "score": 6,
+      "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
+      "source": "pbs_politics"
+    },
+    {
+      "rank": 5,
+      "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+      "score": 6,
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+      "source": "npr_world"
+    },
+    {
+      "rank": 6,
+      "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
+      "score": 6,
+      "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
+      "source": "hackernews"
+    },
+    {
+      "rank": 7,
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "score": 6,
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+      "source": "techcrunch"
+    },
+    {
+      "rank": 8,
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "score": 5,
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 9,
+      "title": "Pentagon bans US Military from buying Chinese 3D Printers",
+      "score": 5,
+      "url": "https://www.tomshardware.com/3d-printing/pentagon-bans-us-military-from-buying-bambu-lab-creality-and-elegoo-3d-printers-bars-military-purchases-of-popular-chinese-brands-with-no-expiration-date-no-general-waiver",
+      "source": "hackernews"
+    },
+    {
+      "rank": 10,
+      "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+      "score": 5,
+      "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27",
+      "source": "hackernews"
+    }
+  ]
+}
