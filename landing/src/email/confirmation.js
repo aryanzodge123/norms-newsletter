@@ -91,8 +91,9 @@ const logo = (origin) =>
 
 /* Norm being followed, the way the app follows a running story. A GIF, because
  * that is the one moving picture mail apps play. It is ten seconds and loops.
- * The banner is pressed as one piece: the mug itself does not move. ?v= goes up
- * when the pictures change, since mail apps hold on to the old ones.
+ * The mug is still until it is followed, and then its steam is the one the app
+ * runs while Norm is thinking. ?v= goes up when the pictures change, since mail
+ * apps hold on to the old ones.
  *
  * Apple Mail picks from the <source>s: the dark one, and a still for a reader
  * who has asked for less motion. Gmail drops them and shows the <img>. Outlook
@@ -103,10 +104,10 @@ const follow = (origin) => {
   const DARK = '(prefers-color-scheme:dark)'
   const CALM = '(prefers-reduced-motion:reduce)'
   return `<tr><td style="padding-top:28px"><picture>
-${src(`${DARK} and ${CALM}`, 'follow-dark-still.png?v=2')}
-${src(DARK, 'follow-dark.gif?v=2')}
-${src(CALM, 'follow-still.png?v=2')}
-<img src="${origin}/email/follow.gif?v=2" width="520" alt="You’re following Norm" style="display:block;border:0;width:100%;max-width:520px;height:auto;border-radius:24px">
+${src(`${DARK} and ${CALM}`, 'follow-dark-still.png?v=3')}
+${src(DARK, 'follow-dark.gif?v=3')}
+${src(CALM, 'follow-still.png?v=3')}
+<img src="${origin}/email/follow.gif?v=3" width="520" alt="You’re following Norm" style="display:block;border:0;width:100%;max-width:520px;height:auto;border-radius:24px">
 </picture></td></tr>
 `
 }
