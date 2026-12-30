@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-30",
+  "edition_number": 205,
+  "edition_type": "fallback",
+  "notice": "Today's brief is a short one. The usual edition could not be built, so here are the stories that ranked highest, with links to the sources. Full service resumes tomorrow.",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Cuba backlash puts distance between US and European allies",
+      "score": 8,
+      "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 2,
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "score": 6,
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 3,
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "score": 6,
+      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "source": "the_hacker_news"
+    },
+    {
+      "rank": 4,
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "score": 5,
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "source": "the_hacker_news"
+    },
+    {
+      "rank": 5,
+      "title": "Anthropic removes hidden Claude Desktop system scanner after backlash",
+      "score": 5,
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash",
+      "source": "hackernews"
+    },
+    {
+      "rank": 6,
+      "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+      "score": 5,
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 7,
+      "title": "Big scientific publisher down for five days due to cybersecurity incident",
+      "score": 5,
+      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident",
+      "source": "hackernews"
+    },
+    {
+      "rank": 8,
+      "title": "'Rig and die': Nigeria's controversial campaign against voter fraud",
+      "score": 5,
+      "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 9,
+      "title": "AI scribes linked to higher billing as some US patients get surprise bills",
+      "score": 5,
+      "url": "https://thenextweb.com/news/ai-scribes-surprise-medical-bills-patients-us",
+      "source": "hackernews"
+    },
+    {
+      "rank": 10,
+      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+      "score": 5,
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    }
+  ]
+}
