@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-31",
+  "edition_number": 206,
+  "edition_type": "fallback",
+  "notice": "Today's brief is a short one. The usual edition could not be built, so here are the stories that ranked highest, with links to the sources. Full service resumes tomorrow.",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
+      "score": 8,
+      "url": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress",
+      "source": "pbs_politics"
+    },
+    {
+      "rank": 2,
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "score": 7,
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 3,
+      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "score": 7,
+      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 4,
+      "title": "Glib*hit – A 26-year-old glibc bug gives you root without a password",
+      "score": 7,
+      "url": "https://glibchit.com",
+      "source": "hackernews"
+    },
+    {
+      "rank": 5,
+      "title": "Some of our customers' account details were exposed",
+      "score": 6,
+      "url": "https://37signals.com/notice/2026-12-30",
+      "source": "hackernews"
+    },
+    {
+      "rank": 6,
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "score": 6,
+      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 7,
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "score": 6,
+      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "source": "the_hacker_news"
+    },
+    {
+      "rank": 8,
+      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "score": 6,
+      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 9,
+      "title": "NSA Warns of A.I.'S Threat to Encryption for Messaging, Banking and More",
+      "score": 5,
+      "url": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html",
+      "source": "hackernews"
+    },
+    {
+      "rank": 10,
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "score": 5,
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "source": "the_hacker_news"
+    }
+  ]
+}
