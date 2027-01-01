@@ -1,0 +1,78 @@
+{
+  "date": "2027-01-01",
+  "edition_number": 207,
+  "edition_type": "fallback",
+  "notice": "Today's brief is a short one. The usual edition could not be built, so here are the stories that ranked highest, with links to the sources. Full service resumes tomorrow.",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "score": 7,
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 2,
+      "title": "Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism",
+      "score": 7,
+      "url": "https://www.pbs.org/newshour/politics/trump-invokes-1950s-anti-communist-law-after-u-s-strikes-on-cuba-draw-criticism",
+      "source": "pbs_politics"
+    },
+    {
+      "rank": 3,
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "score": 7,
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_world"
+    },
+    {
+      "rank": 4,
+      "title": "Some of our customers' account details were exposed",
+      "score": 6,
+      "url": "https://37signals.com/notice/2026-12-30",
+      "source": "hackernews"
+    },
+    {
+      "rank": 5,
+      "title": "Will I get the £100 energy payment and when will I receive it?",
+      "score": 6,
+      "url": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_business"
+    },
+    {
+      "rank": 6,
+      "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+      "score": 6,
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
+      "source": "npr_politics"
+    },
+    {
+      "rank": 7,
+      "title": "Seattle judge hold Kalshi in contempt over betting ban, imposes $120K-a-day fine",
+      "score": 6,
+      "url": "https://www.atg.wa.gov/news/news-releases/wa-judge-finds-kalshi-contempt-court-order",
+      "source": "hackernews"
+    },
+    {
+      "rank": 8,
+      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "score": 6,
+      "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "source": "the_hacker_news"
+    },
+    {
+      "rank": 9,
+      "title": "Four things to consider as energy prices soar",
+      "score": 6,
+      "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_business"
+    },
+    {
+      "rank": 10,
+      "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "score": 6,
+      "url": "https://www.nasa.gov/news-release/nasa",
+      "source": "nasa_news"
+    }
+  ]
+}
