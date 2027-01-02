@@ -1,0 +1,78 @@
+{
+  "date": "2027-01-02",
+  "edition_number": 208,
+  "edition_type": "fallback",
+  "notice": "Today's brief is a short one. The usual edition could not be built, so here are the stories that ranked highest, with links to the sources. Full service resumes tomorrow.",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "New U.S. and Israeli strikes on Iran put regional allies on edge",
+      "score": 9,
+      "url": "https://www.pbs.org/newshour/show/new-u-s-and-israeli-strikes-on-iran-put-regional-allies-on-edge",
+      "source": "pbs_world"
+    },
+    {
+      "rank": 2,
+      "title": "US and Israel Striking Iran on Jan 1",
+      "score": 9,
+      "url": "https://www.bbc.com/news/live/cm9wwgg2vnk9t",
+      "source": "hackernews"
+    },
+    {
+      "rank": 3,
+      "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+      "score": 7,
+      "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+      "source": "npr_world"
+    },
+    {
+      "rank": 4,
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "score": 7,
+      "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "source": "the_hacker_news"
+    },
+    {
+      "rank": 5,
+      "title": "Anthropic shared chat titles and location data with Sift for 18 months",
+      "score": 6,
+      "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+      "source": "hackernews"
+    },
+    {
+      "rank": 6,
+      "title": "Iran in near-total internet blackout",
+      "score": 5,
+      "url": "https://mastodon.social/@netblocks/117889267005502814",
+      "source": "hackernews"
+    },
+    {
+      "rank": 7,
+      "title": "Stewart Brand has died",
+      "score": 4,
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "source": "hackernews"
+    },
+    {
+      "rank": 8,
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "score": 4,
+      "url": "https://www.petervijeh.com/projects/iran-strike",
+      "source": "hackernews"
+    },
+    {
+      "rank": 9,
+      "title": "Stewart Brand Has Died",
+      "score": 4,
+      "url": "http://oldvcr.blogspot.com/2027/01/stewart-brand-has-died.html",
+      "source": "hackernews"
+    },
+    {
+      "rank": 10,
+      "title": "Unboxing and Booting an Untouched, Nearly-Unknown PC from 1983",
+      "score": 3,
+      "url": "https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983",
+      "source": "hackernews"
+    }
+  ]
+}
